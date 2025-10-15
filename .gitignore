@@ -1,8 +1,1 @@
-```
-# Configuration and playbook files
-*.yml
-*.yaml
-
-# Preserve existing rules
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file 'PGAyGx7JseS9U1hC.hcl' appears to be a source/config file (HCL format used by tools like Terraform), and there are no build artifacts, dependencies, or temporary files in the change list.

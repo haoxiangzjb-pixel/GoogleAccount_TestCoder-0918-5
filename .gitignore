@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'ofCecaBqpGbx.jl' is a Julia source code file and should not be added to .gitignore.
+Nothing to output - the added file 'find_emails.pl' is a source code file (Perl script) and no build artifacts, dependencies, or temporary files are present in the changes.

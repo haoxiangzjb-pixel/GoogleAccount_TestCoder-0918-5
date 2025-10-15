@@ -1,1 +1,34 @@
-(book_1760525722319821242.json is a data file, not a build artifact, dependency, or temp file - it appears to be a legitimate project file that should be tracked in git, so no .gitignore rules are needed)
+```
+# TypeScript build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Temp files
+*.tmp
+.DS_Store
+Thumbs.db
+```

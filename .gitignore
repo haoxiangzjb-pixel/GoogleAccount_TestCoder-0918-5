@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing should be ignored based on the provided file changes. The added file 'ofCecaBqpGbx.jl' is a Julia source code file and should not be added to .gitignore.

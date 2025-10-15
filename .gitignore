@@ -1,10 +1,57 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~
+*.py.class
+*.py.obj
+*.py.o
+*.py.dll
+*.py.so
+*.py.a
+*.py.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*config*.ini
-db_config_*.ini
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
+target/
+.gradle/
+.cargo/
+zig-cache/
+julia-*/
 ```

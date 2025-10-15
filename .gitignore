@@ -1,31 +1,23 @@
 ```
 # Compiled and build artifacts
-*.fsi
-*.fsx
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
+*.pyc
+__pycache__/
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.userprefs
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```

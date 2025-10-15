@@ -1,5 +1,17 @@
-(date-formatter.pipe.ts is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.pl~
 
-```ts
+# Logs and temp files
+*.tmp
+*.log
 
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

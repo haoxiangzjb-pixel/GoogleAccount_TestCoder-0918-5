@@ -1,9 +1,34 @@
 ```
-# GraphQL schema files
-*.graphql
+# Compiled files
+*.mlc
+*.cmi
+*.cmo
+*.cmx
+*.o
 
-# If these are generated schema files, you might want to ignore them
-# Otherwise, remove this line if they are source files
-schema.graphql
-pPopCui5aY.graphql
+# Dune build artifacts
+_build/
+_dune/
+.dune/
+
+# OPAM local switch
+.opam/
+
+# Merlin configuration
+.merlin
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```

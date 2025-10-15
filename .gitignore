@@ -1,18 +1,4 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-
-# Dependencies
-target/
-
-# Editors
-.idea/
-
-# Scala-specific
-*.tasty
-*.jar
-lib_managed/
-project_target/
+# CI/CD
+.gitlab-ci.yml
 ```

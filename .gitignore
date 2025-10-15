@@ -1,1 +1,37 @@
-Nothing should be ignored based on the provided file changes. The added file 'PGAyGx7JseS9U1hC.hcl' appears to be a source/config file (HCL format used by tools like Terraform), and there are no build artifacts, dependencies, or temporary files in the change list.
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Tests
+.pytest_cache/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.out
+```

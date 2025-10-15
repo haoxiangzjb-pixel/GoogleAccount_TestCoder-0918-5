@@ -1,4 +1,26 @@
 ```
 # Compiled and build artifacts
-*.fs
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

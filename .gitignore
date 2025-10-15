@@ -1,1 +1,3 @@
-Nothing should be ignored in this case. The added file 'mVFtsLLRkN.swift' is a source code file (Swift file) and should be tracked in the repository. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
+```
+*.pp
+```

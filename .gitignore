@@ -1,4 +1,15 @@
 ```
-# Compiled and build artifacts
-*.ml
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Package manager
+package-lock.json
 ```

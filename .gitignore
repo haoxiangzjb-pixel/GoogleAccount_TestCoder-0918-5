@@ -1,6 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.temp
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'person_189055f8b6a5fc9d.rb' is a source code file (.rb extension) which should not be ignored.

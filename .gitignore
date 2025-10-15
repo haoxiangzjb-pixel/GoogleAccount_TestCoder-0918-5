@@ -1,5 +1,16 @@
-(date-formatter.pipe.ts is a source file, so no ignores needed)
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
 
-```ts
+# Temporary files
+*.tmp
+*.temp
 
+# Logs
+*.log
 ```

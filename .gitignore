@@ -1,26 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
+(get-user-info.ps1 is a PowerShell script file, which is a source code file, so no files in the changes need to be ignored)
 
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty - output nothing)

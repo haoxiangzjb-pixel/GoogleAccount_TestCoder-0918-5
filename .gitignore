@@ -1,12 +1,13 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Package files
+*.deb
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
 *.swp
+
+# Logs
+*.log
 
 # Environment
 .env
@@ -17,6 +18,21 @@ __pycache__/
 .vscode/
 .idea/
 
-# VBA specific
-*.vba
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.out
+
+# Dependencies
+node_modules/
+.venv/
+venv/
 ```

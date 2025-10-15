@@ -1,3 +1,22 @@
 ```
-# SQL query files are source code - no need to ignore
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```

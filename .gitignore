@@ -1,27 +1,30 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.fsx
+*.fsi
+*.dll
+*.exe
+*.pdb
+*.cache
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.paket/
+packages/
+bin/
+obj/
 
-# Logs and temp files
+# Editors
+.vs/
+.vshost/
+.userprefs
+
+# Logs
 *.log
-*.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 
 # OS generated files
 .DS_Store

@@ -1,1 +1,13 @@
-Nothing should be ignored based on the provided file changes. The added file 'aoGPmg8e6B.cpp' is a source code file and should not be added to .gitignore.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```

@@ -1,1 +1,7 @@
-(empty)
+```
+# Assembly files
+*.asm
+
+# Temporary files
+tmp.*
+```

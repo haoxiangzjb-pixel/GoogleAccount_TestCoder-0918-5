@@ -1,21 +1,25 @@
 ```
-# Ada build artifacts
-*.adb
-*.ali
+# Compiled and build artifacts
 *.o
 *.obj
+*.exe
+*.dll
 *.so
 *.a
+*.out
 
 # Dependencies
-lib/
-obj/
-**/build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,4 +29,105 @@ obj/
 # Editors
 .vscode/
 .idea/
+
+# Build directories
+build/
+dist/
+target/
+*.egg-info/
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# Node specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# C/C++ specific
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Go specific
+*.exe
+*.test
+*.prof
+go.sum
+go.mod.bak
+
+# Rust specific
+target/
+Cargo.lock
+
+# Julia specific
+julia-*/
+
+# Zig specific
+zig*/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```

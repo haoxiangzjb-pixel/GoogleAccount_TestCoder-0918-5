@@ -1,37 +1,26 @@
-*.ml~*
-*.mli~*
-.DS_Store
-Thumbs.db
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
-*.out
-*.a
-*.so
-*.dll
-*.exe
-*.class
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-node_modules/
-venv/
-.venv/
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-.gradle/
-julia-*/
-zig*/
+
+# System files
+.DS_Store
+Thumbs.db
+```

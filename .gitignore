@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Temporary files
+*.tmp
+
+# Generated files
+*_*.json
 ```

@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'dff_testbench_h7k2m.v' appears to be a Verilog source file, which should be tracked in version control.
+```
+# Configuration and playbook files
+*.yml
+*.yaml
+
+# Preserve existing rules
+*.log
+```

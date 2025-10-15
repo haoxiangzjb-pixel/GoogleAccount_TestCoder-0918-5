@@ -1,9 +1,11 @@
 ```
-# Executables
-find_max
+# R plots and generated images
+Rplots.pdf
+*.png
 
-# Temporary result files
-*.txt
-!*.txt  # Keep txt files that are not temporary results
-result_*.txt
+# R build artifacts
+*.rds
+*.RData
+.Rhistory
+.Rprofile
 ```

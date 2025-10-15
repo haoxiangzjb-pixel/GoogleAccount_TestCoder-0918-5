@@ -1,4 +1,35 @@
 ```
-# Build system
-Makefile_2147
+# Vue.js/JavaScript build artifacts
+dist/
+build/
+*.js.map
+*.css.map
+
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and test results
+coverage/
+htmlcov/
+*.coverage
+.nyc_output/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

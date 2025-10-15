@@ -1,29 +1,5 @@
-```
-# Compiled and build artifacts
-*.mlc
-*.cmi
-*.cmo
-*.cmx
-*.o
-*.obj
+(date-formatter.pipe.ts is a source file, so no ignores needed)
 
-# Dependencies
-_dune/
-.opam/
-esy.lock/
+```ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.out
 ```

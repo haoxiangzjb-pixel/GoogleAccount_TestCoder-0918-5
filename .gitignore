@@ -1,34 +1,23 @@
 ```
-# Compiled files
-*.mlc
-*.cmi
-*.cmo
-*.cmx
+# Compiled and build artifacts
+*.beam
 *.o
 *.obj
 
-# OCaml build artifacts
-_dbuild/
-*.native
-*.byte
-*.run
-
 # Dependencies
-.opam/
-.dune/
-esy.lock/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+.eunit/
+_rebar/
+_rebar3/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
+
+# Erlang-specific
+erl_crash.dump
 ```

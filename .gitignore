@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing to output - the change list contains only a source code file (.py) with no build artifacts, dependencies, or temporary files that need to be ignored.

@@ -1,1 +1,37 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_abc123.php` is a source code file that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+
+# TeXstudio
+*.fls
+*.fdb_latexmk
+
+# Texmaker
+*.synctex(busy)
+
+# Overleaf
+*.zip
+*.gz
+
+# Temporary files
+*.tmp
+*.temp
+*~
+\#*\#
+.swp
+.swo
+```

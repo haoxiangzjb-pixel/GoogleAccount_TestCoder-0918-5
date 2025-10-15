@@ -1,1 +1,10 @@
-(recipe_install_package_29384.rb is a source code file, not a build artifact, dependency, or temp file, so no .gitignore rules are needed)
+```
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test files
+.test_*
+```

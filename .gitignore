@@ -1,32 +1,37 @@
 ```
 # Compiled and build artifacts
-*.fsx
-*.fsi
-*.dll
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.a
+*.so
 *.exe
-*.pdb
-*.cache
+*.out
 
 # Dependencies
-.paket/
-packages/
-bin/
-obj/
+_dune/
+.opam/
+esy.lock/
 
 # Editors
-.vs/
-.vshost/
-.userprefs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
 
 # Logs
 *.log
+*.tmp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Coverage
+_coverage/
+htmlcov/
+.coverage
 ```

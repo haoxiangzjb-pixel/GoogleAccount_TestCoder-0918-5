@@ -1,16 +1,14 @@
 ```
 # Compiled and build artifacts
-*.mlc
-*.cmi
-*.cmo
-*.cmx
 *.o
 *.obj
+*.out
+target/
 
 # Dependencies
-_dune/
-.opam/
-esy.lock/
+Cargo.lock
+vendor/
+.cargo/
 
 # Logs and temp files
 *.log
@@ -21,9 +19,16 @@ esy.lock/
 .vscode/
 .idea/
 
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.out
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
 ```

@@ -1,31 +1,37 @@
 ```
-# Compiled and build artifacts
-*.fsi
-*.fsx
-*.exe
-*.dll
+# Julia build artifacts and dependencies
+*.ji
+*.jl.cov
+*.jl.mem
 *.so
-*.o
-*.obj
-*.out
+*.dylib
+*.dll
 
-# Dependencies
-.paket/
-packages/
-bin/
-obj/
+# Julia environment and cache
+.julia/
+__pycache__/
+*.pyc
 
-# Logs and temp files
+# Build and distribution
+build/
+dist/
+*.tar.gz
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
-*.userprefs
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```

@@ -1,1 +1,15 @@
-Nothing should be ignored since only a source code file (.f90) was added.
+```
+#Temp files
+*.tmp
+*.swp
+*.swo
+
+#Go specific
+*.o
+*.a
+*.out
+*.test
+*.prof
+go.mod
+go.sum
+```

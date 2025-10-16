@@ -1,17 +1,33 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Compiled files
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Build artifacts
+dist/
+build/
+cabal-dist/
+.stack-work/
+
+# Dependencies
+.cabal-sandbox/
+_ghc/
+.hie/
 
 # Logs and temp files
+*.log
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```

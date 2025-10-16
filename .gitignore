@@ -1,8 +1,13 @@
-```gitignore
-# PowerShell related
-*.ps1
-*.psm1
-*.psd1
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log
@@ -12,13 +17,12 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# System files
 .DS_Store
-Thumbs.db
 ```

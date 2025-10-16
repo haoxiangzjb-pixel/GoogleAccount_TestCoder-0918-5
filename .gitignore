@@ -1,7 +1,4 @@
 ```
-# R plots and temporary files
-Rplots.pdf
-*.r
-tmp.*.r
-*.png
+# Compiled and build artifacts
+*.hs
 ```

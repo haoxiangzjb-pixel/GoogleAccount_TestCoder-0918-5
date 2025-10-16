@@ -1,7 +1,7 @@
 ```
-# Temporary files
-*.tmp
-
-# Generated HTML files
-*.html
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
 ```

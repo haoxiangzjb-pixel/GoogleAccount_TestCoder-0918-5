@@ -1,1 +1,12 @@
-Nothing should be ignored in this case, as the changes only include Ruby source files (.rb) which are source code files that should be tracked in version control.
+```
+# Zig compiler distribution
+zig-*/
+
+# Data files
+*.dat
+
+# Dependencies and build artifacts
+zig-linux-x86_64-0.13.0/
+
+```
+zig.tar.xz

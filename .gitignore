@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-.gradle/
-build/
-dist/
+.Packages/
+.build/
+DerivedData/
 
 # Logs and temp files
 *.log

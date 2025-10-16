@@ -1,4 +1,7 @@
-```toml
-# Configuration
-app_config.toml
+```
+# Temporary files
+*.tmp
+
+# Generated HTML files
+*.html
 ```

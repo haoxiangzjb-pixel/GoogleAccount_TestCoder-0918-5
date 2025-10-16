@@ -1,36 +1,48 @@
-```
-# Compiled and build artifacts
+```r
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
 *.o
-*.obj
-*.out
+*.so
+*.dll
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
 
-# Logs and temp files
-*.log
+# R packages and dependencies
+.packrat/
+renv/
+library/
+
+# Temporary files
 *.tmp
-*.swp
+*~
+```
 
-# Environment
-.env
-.env.local
-.env.*
+Wait, I need to reconsider. The scatter plot image file (.png) was added as a source file, not a build artifact. In R projects, plot images are often intentionally committed as output examples. Let me revise:
 
-# Editors
-.vscode/
-.idea/
+```r
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# R packages and dependencies
+.packrat/
+renv/
+library/
 
-# Build directories
-build/
-dist/
-target/
+# Temporary files
+*.tmp
+*~
 ```

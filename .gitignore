@@ -1,4 +1,15 @@
 ```
-# XML files
-*.xml
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Package lock file
+package-lock.json
 ```

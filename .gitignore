@@ -1,6 +1,35 @@
-```
-*.tmp
-*.swp
+```fsharp
+# F# specific ignores
+*.fsproj.user
+*.fsi
+*.fsx
+*.fsscript
+
+# Build artifacts
+bin/
+obj/
+out/
+dist/
+
+# Dependencies
+.paket/
+packages/
+
+# Logs
 *.log
-tmp.*.kt
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+(book_MqKP2t.json is a data/config file, not a build artifact or temp file - no ignores needed)

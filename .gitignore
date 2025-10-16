@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file `ViewController_cc8195a90c8c3465.swift` appears to be a source code file that should be tracked in version control.
+```
+# Configuration and YAML files
+*.yml
+*.yaml
+
+# But preserve the specific YAML files that were added
+!334045cdafe41a3c.yml
+!restart_service_playbook.yml
+```

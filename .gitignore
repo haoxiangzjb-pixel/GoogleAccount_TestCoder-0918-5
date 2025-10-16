@@ -1,11 +1,24 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Temp files
+*.tmp
+*~
 
-# R build artifacts
-*.rds
-*.RData
-.Rhistory
-.Rprofile
+# Makefile artifacts
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Backup files
+*~
+\#*\#
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

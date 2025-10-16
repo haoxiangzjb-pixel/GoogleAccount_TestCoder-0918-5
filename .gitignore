@@ -1,14 +1,11 @@
 ```
-# Build artifacts
-zig-cache/
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
 *.out
 
 # Dependencies
-.zig-cache/
-zig-*/
+vendor/
 
 # Logs and temp files
 *.log
@@ -23,4 +20,41 @@ zig-*/
 # Editors
 .vscode/
 .idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Go specific
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+
+# Node.js specific
+node_modules/
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

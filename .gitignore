@@ -1,5 +1,34 @@
-(date-formatter.pipe.ts is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.o
+*.out
 
-```ts
+# Dependencies
+Packages/
+.build/
+DerivedData/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+Thumbs.db
 ```

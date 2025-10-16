@@ -1,15 +1,12 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
+# Swap files
+*swap_output_*.txt
+swap_template
 
 # Temporary files
 *.tmp
-*.temp
+*.swp
+*.swo
 
 # Logs
 *.log

@@ -1,26 +1,36 @@
 ```
-# Build artifacts
-zig-cache/
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
 *.out
 
 # Dependencies
-.zig-cache/
-zig-*/
+*.framework/
+*.dylib
+*.a
+*.so
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.DS_Store
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Build directories
+build/
+dist/
 ```

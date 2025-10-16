@@ -1,27 +1,15 @@
 ```
-# Compiled and build artifacts
-*.nimble
-*.nims
-*.out
-*.exe
-
-# Dependencies
-.nimble/
-nimcache/
-
-# Logs and temp files
+# LaTeX auxiliary files
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```

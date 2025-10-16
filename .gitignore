@@ -1,27 +1,4 @@
 ```
-# VBA/Office files
-*.bas
-*.frm
-*.cls
-*.vba
-*.vbs
-*.bas~
-*.frm~
-*.cls~
-
-# Backup and temp files
-*~
-*.tmp
-*.temp
-*.bak
-*.backup
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.cr
 ```

@@ -1,21 +1,27 @@
 ```
-# Configuration and test files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+target/
+.libs/
 
-# Logs and temporary files
+# Editors
+.idea/
+.vscode/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
+# Environment
+.env
+.env.local
+*.env.*
 
 # Python
 __pycache__/
@@ -36,6 +42,36 @@ nosetests.xml
 coverage.xml
 *.cover
 *.log
-.gitlab-ci.yml
-test_config_*.yml
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Scala
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+.libs
+.DS_Store
+Thumbs.db
+
+# Build tool specific
+project/target/
+project/project/target/
+target/
+.libs/
+lib_managed/
+src_managed/
+javadoc/
+-tmp/
+-rt/
+*.iml
+*.ipr
+*.iws
+*.sbt
+*~
+*.log
+.DS_Store
 ```

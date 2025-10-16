@@ -1,5 +1,4 @@
-(HttpTriggerFunction_8a3f9b2e.cs is a source code file, so no .gitignore rules needed)
-
-```gitignore
-
+```
+# Configuration files
+*.hcl
 ```

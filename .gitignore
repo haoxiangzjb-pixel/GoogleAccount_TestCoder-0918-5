@@ -1,31 +1,6 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# JSON files that appear to be build artifacts or temporary files
+*.json
 
-# Dependencies
-target/
-lib_managed/
-project_target/
-.mypy_cache/
-.pytest_cache/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Preserve any existing rules
 ```

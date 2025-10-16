@@ -1,4 +1,21 @@
 ```
-# XML files
-*.xml
+# R plots and generated images
+r_plots/
+
+# Dependencies
+# R libraries would typically go here if needed
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.Rproj.user/
+.Rhistory
+.Rdata
 ```

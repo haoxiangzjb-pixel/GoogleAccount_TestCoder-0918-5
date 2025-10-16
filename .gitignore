@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file `sumFunction_12345.js` is a source code file that should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.gen-*
+gen-*/
+```

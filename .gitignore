@@ -1,23 +1,35 @@
-```bash
-# Temporary shell scripts
-*.sh~
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Logs and temp files
-*.tmp
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
 *.log
 
-# Environment
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```

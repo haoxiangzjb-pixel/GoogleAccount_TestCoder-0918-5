@@ -1,28 +1,5 @@
 ```
-# Ada build artifacts
-*.adb
-*.ali
-*.o
-*.obj
-*.so
-*.a
-
-# Dependencies
-lib/
-obj/
-**/build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# GraphQL schema files
+schema.graphql
+rQkAUicwHs.graphql
 ```

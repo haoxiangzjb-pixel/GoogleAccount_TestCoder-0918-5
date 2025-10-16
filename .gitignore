@@ -1,34 +1,22 @@
 ```
-# Compiled files
-*.mlc
-*.cmi
-*.cmo
-*.cmx
-*.o
+# Compiled and build artifacts
+*.fs
 
-# Dune build artifacts
-_build/
-_dune/
-.dune/
-
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Dependencies
+julia-*/
+zig*/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```

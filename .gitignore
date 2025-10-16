@@ -1,15 +1,36 @@
 ```
-#Temp files
-*.tmp
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv.lock
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
+*.tmp
 
-#Go specific
-*.o
-*.a
-*.out
-*.test
-*.prof
-go.mod
-go.sum
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```

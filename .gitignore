@@ -1,19 +1,30 @@
 ```
-# Rust-specific ignores
-target/
-Cargo.lock
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-# JSON data files (assuming these are generated/intermediate files)
-user_data_*.json
-user_instance_*.json
+# Dependencies
+node_modules/
 
-# Compiled artifacts
-*.exe
-*.dll
-*.so
-*.dylib
-*.a
-*.lib
-*.obj
-*.o
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Distribution and build
+dist/
+build/
+coverage/
+htmlcov/
+*.out
 ```

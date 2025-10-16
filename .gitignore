@@ -1,8 +1,1 @@
-```
-# Configuration and playbook files
-*.yml
-*.yaml
-
-# Preserve existing rules
-*.log
-```
+(empty)

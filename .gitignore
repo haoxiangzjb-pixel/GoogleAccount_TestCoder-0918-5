@@ -1,4 +1,5 @@
 ```
-# Build system
-Makefile.random123
+# Configuration files
+*.yml
+*.yaml
 ```

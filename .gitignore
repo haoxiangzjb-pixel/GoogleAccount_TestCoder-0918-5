@@ -1,16 +1,29 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Compiled/Generated VBA files
-*.frx
+# Dependencies
+vendor/
+*.mod
+*.sum
 
-# Backup files
-*.bak
-*~
-*.tmp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

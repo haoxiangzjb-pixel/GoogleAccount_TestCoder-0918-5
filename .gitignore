@@ -1,16 +1,29 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.min.js
-*.bundle.js
+# Compiled files
+*.csproj.user
+*.useros
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.log
+*.ilk
+*.pdb
+*.ipch
+*.iobj
+*.ipdb
+*.tlog
+*.exp
+*.lib
+*.dat
 
 # Dependencies
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+packages/
+bin/
+obj/
+out/
 
 # Environment
 .env
@@ -18,13 +31,20 @@ node_modules/
 .env.*
 
 # Editors
+.vs/
 .vscode/
-.idea/
+*.swp
+*.swo
 
-# Distribution and build
-dist/
-build/
-coverage/
-htmlcov/
-*.out
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
 ```

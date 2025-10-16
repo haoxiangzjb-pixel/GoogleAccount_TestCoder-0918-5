@@ -1,32 +1,28 @@
-```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-*.map
+```matlab
+# Compiled and build artifacts
+*.mex*
+*._mex
+*.fig
+*.mat
+*.p
 
 # Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
++*
+@*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
-# Environment
-.env
-.env.local
-.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution
-dist/
-build/
+# System
+.DS_Store
+Thumbs.db
 ```

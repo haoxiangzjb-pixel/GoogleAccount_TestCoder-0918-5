@@ -1,6 +1,21 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-*.xml
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.go
+*.thrift.swift
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.ts
+gen-*/
 ```

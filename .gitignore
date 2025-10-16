@@ -1,38 +1,19 @@
 ```
-# Package files
-*.deb
-
-# Temporary files
+#Temp files
 *.tmp
-*.swp
+*.temp
+tmp.*
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+#Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+#System files
+.DS_Store
+Thumbs.db
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-*.out
-
-# Dependencies
-node_modules/
-.venv/
-venv/
+#Logs
+*.log
 ```

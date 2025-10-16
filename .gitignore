@@ -1,38 +1,23 @@
 ```
-# Package files
-*.deb
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Build artifacts
-dist/
-build/
+# Compiled and build artifacts
 *.o
 *.obj
 *.out
 
 # Dependencies
-node_modules/
-.venv/
-venv/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
 ```

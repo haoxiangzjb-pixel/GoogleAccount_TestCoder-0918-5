@@ -1,1 +1,1 @@
-(book_1760525722319821242.json is a data file, not a build artifact, dependency, or temp file - it appears to be a legitimate project file that should be tracked in git, so no .gitignore rules are needed)
+(data-fetch.service.ts is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)

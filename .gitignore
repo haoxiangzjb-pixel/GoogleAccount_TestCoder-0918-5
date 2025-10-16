@@ -1,37 +1,35 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.o
-*.a
-*.so
-*.exe
-*.out
-
 # Dependencies
-_dune/
-.opam/
-esy.lock/
+.dart_tool/
+.build/
+dist/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-*.tmp
 
 # Coverage
-_coverage/
+coverage/
 htmlcov/
 .coverage
+
+# Python artifacts (if any Python files exist)
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Other common ignores
+.DS_Store
+Thumbs.db
 ```

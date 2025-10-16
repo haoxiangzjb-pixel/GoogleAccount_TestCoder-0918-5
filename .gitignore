@@ -1,11 +1,37 @@
-```
-# Compiled and build artifacts
-*.pl~
+```php
+# PHP compiled files
+*.phpc
+*.php~
 
-# Temp files
+# Cache and temporary files
 *.tmp
-*.swp
+*.temp
+*.cache
 
-# Logs
+# Log files
 *.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Composer dependencies (if PHP project)
+vendor/
+composer.lock
+
+# Build/dist directories
+build/
+dist/
 ```

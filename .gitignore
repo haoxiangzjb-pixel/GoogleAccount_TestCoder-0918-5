@@ -1,1 +1,4 @@
-Nothing to output - the change list contains only a source code file (.py) with no build artifacts, dependencies, or temporary files that need to be ignored.
+```
+# Docker compose files with hashes
+docker-compose-*.yml
+```

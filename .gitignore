@@ -1,11 +1,26 @@
 ```
-# Puppet related
-.r10k/
-.puppet-lint-cache
-pkg/
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.pyc
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
-modules/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -15,13 +30,44 @@ modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# Build and distribution
+dist/
+build/
+coverage/
+htmlcov/
+*.coverage
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```

@@ -1,1 +1,6 @@
-Nothing to output - the added file 'get-user-info.ps1' is a PowerShell script file which is source code and should not be ignored.
+```
+# Assembly/object files
+*.o
+*.obj
+*.s
+```

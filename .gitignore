@@ -1,25 +1,18 @@
 ```
-# PowerShell script files
-*.ps1
-
-# Temporary/intermediate files
+# Temporary and backup files
 *.tmp
-*.swp
-*.swo
+*.bak
+*.backup
+*~
+.bash_history
+.history
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Shell script backups
+*.sh~
+*.sh.backup
+*.sh.bak
 
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Specific backup files
+backup_script.sh
+sB3M0Gy0Ko.sh
 ```

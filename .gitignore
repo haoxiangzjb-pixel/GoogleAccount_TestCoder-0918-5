@@ -1,3 +1,42 @@
-(get-user-info.ps1 is a PowerShell script file, which is a source code file, so no files in the changes need to be ignored)
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-(empty - output nothing)
+# Temporary Python files
+*.py~*
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Build artifacts
+dist/
+build/
+*.out
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+```

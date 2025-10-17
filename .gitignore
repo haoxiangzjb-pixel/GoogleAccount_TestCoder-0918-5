@@ -1,27 +1,30 @@
 ```
-# VBA/Office files
-*.bas
-*.frm
-*.cls
-*.vba
-*.vbs
-*.bas~
-*.frm~
-*.cls~
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
 
-# Backup and temp files
-*~
+# Dependencies
+lib/
+local/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
-*.bak
-*.backup
+*.swp
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# System files
+.DS_Store
+Thumbs.db
 ```

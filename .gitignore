@@ -2,12 +2,15 @@
 # Compiled and build artifacts
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+target/
+Cargo.lock
 
 # Logs and temp files
 *.log
@@ -17,19 +20,15 @@ vendor/
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build directories
-build/
-dist/
-target/
-
-# Package management
-*.tar.gz
-*.zip
-*.gz
+# Rust-specific
+**/target/
+Cargo.lock
 ```

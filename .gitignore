@@ -1,11 +1,28 @@
 ```
-# PowerShell script artifacts
-*.ps1
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.nqp
 
-# Temp files
-*.tmp
-*.temp
+# Dependencies
+lib/
+blib/
+pm-to-blib/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

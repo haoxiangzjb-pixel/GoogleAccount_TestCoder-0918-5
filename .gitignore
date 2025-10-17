@@ -4,13 +4,12 @@
 *.obj
 *.out
 
-# Executables
-find_max
-
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 ```

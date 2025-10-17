@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -23,7 +24,14 @@ vendor/
 .vscode/
 .idea/
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# VBA/Excel specific
+*.bas
+*.vba
+*.xlsm
+*.xlsb
+
+# Backup files
+*~
+*.bak
+*.old
 ```

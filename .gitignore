@@ -1,5 +1,11 @@
 ```
-# Generated from file changes
-*.thrift~
-*.thrift.bak
+# Logs
+*.log
+
+# Perl specific
+*.pl~
+
+# Temp files
+*.tmp
+*.swp
 ```

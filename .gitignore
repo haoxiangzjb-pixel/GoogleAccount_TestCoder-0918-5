@@ -1,1 +1,33 @@
-Nothing should be ignored based on the provided file changes. The added file 'VODuBZAk.cs' appears to be a source code file that should be tracked in version control.
+```
+# Compiled Java files
+*.class
+
+# Dependencies
+lib/
+libs/
+target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
+*~
+```

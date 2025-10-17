@@ -1,1 +1,44 @@
-Nothing should be ignored based on the provided file changes. The added file `form_handler_abc123.php` is a source code file that should be tracked in version control.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+lib/
+out/
+coverage/
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# TypeScript cache
+*.ts.map
+*.js.map
+
+# Build outputs
+*.bundle.js
+*.min.js
+```

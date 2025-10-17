@@ -1,7 +1,30 @@
 ```
-# Temporary files
-*.tmp
+# Compiled files
+*.class
 
-# Generated files
-*_*.json
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
 ```

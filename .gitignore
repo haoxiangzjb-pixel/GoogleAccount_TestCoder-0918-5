@@ -1,6 +1,17 @@
 ```
-# Compiled files
-*.pl~
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+
+# Dependencies
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log

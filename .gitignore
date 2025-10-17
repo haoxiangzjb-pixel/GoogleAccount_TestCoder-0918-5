@@ -1,7 +1,36 @@
 ```
-# Temporary files
+# VBA specific ignores
+*.vba.bak
+*.vba~
+*.bak
+*~
+
+# Editor/IDE files
+*.swp
+*.swo
 *.tmp
 
-# Generated files
-*_*.json
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

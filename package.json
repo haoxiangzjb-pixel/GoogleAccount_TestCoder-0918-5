@@ -1,0 +1,13 @@
+{
+  "name": "hello-gcf",
+  "version": "1.0.0",
+  "description": "A simple Google Cloud Function",
+  "main": "ba14e0168bfb0dee.js",
+  "scripts": {
+    "start": "node ba14e0168bfb0dee.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {}
+}

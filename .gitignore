@@ -1,20 +1,17 @@
 ```
-# Configuration files
-*.yaml
-*.yml
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+# Jenkins artifacts
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Dependencies
 node_modules/
@@ -23,29 +20,10 @@ venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
-.julia/
-zig*/
-julia-*/
-
-# Build artifacts
 dist/
 build/
 target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
+.gradle/
 
 # System files
 .DS_Store
@@ -79,13 +57,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-
-# MyPy
-.mypy_cache/
-
-# Pytest
-.pytest_cache/
 ```

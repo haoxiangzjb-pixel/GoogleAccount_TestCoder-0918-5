@@ -1,5 +1,40 @@
-(crystal_queue_manager_5432.cr is a source file, so no ignores needed)
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
 
-```gitignore
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
 
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```

@@ -1,3 +1,29 @@
-(view_408fde8648904ecd.py is a source file, not a build artifact or dependency, so no ignores needed)
+```
+# Logs
+*.log
 
-(empty)
+# Scala
+*.class
+*.jar
+*.scala
+
+# Temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Process specific log file
+hs_err_pid875.log
+```

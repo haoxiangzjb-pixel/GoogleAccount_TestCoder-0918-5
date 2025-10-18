@@ -1,18 +1,9 @@
 ```
-# Compiled files
-*.pl~
-
-# Logs and temp files
-*.log
+# Backup and temporary files
+*backup_*.sh
+*.bak
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Test files
+testfile.txt.bak
 ```

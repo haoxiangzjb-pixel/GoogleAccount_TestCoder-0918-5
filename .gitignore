@@ -1,3 +1,34 @@
-(button-style-23847.css is a source file, so it should not be added to .gitignore)
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
 
-Nothing to output.
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.pdf
+
+# Temporary files
+*.tmp
+*~
+```
+
+Wait, I need to reconsider. The PNG file is likely a generated plot/image that should be tracked since it's part of the R project output. Let me reconsider:
+
+```
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+
+# Temporary files
+*.tmp
+*~
+```

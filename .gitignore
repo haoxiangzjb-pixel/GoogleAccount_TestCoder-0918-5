@@ -1,29 +1,11 @@
 ```
-# Perl compiled files
-*.plc
-*.pmc
-*.plx~
-
-# Temporary files
+#Temp files
 *.tmp
 *.temp
-*~
 
-# Logs
-*.log
+#Lua specific
+*.lua~
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS specific
-.DS_Store
-Thumbs.db
+#General temp files
+tmp.*
 ```

@@ -1,14 +1,19 @@
 ```
-# Configuration and test files
-*.yml
-*.yaml
+# Compiled and build artifacts
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+target/
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+lib_managed/
+project/project/
+.project
+.classpath
 
-# Logs and temporary files
+# Logs and temp files
 *.log
 *.tmp
 *.swp
@@ -16,26 +21,12 @@
 # Editors
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.gitlab-ci.yml
-test_config_*.yml
+# SBT specific
+*.sbt
+project/
+dist/
 ```

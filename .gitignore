@@ -1,54 +1,23 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Database files
+*.sql
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pipenv/
-.venv.bak/
-requirements.txt.bak
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.
+*.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs
+*.log
 
-# Build directories
-build/
-dist/
-*.egg-info/
+# Temporary files
+*.tmp
+*.temp
+*~
+```
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+Wait, let me reconsider. The only added file is `ewi86rp6.sql` which appears to be a SQL file. SQL files are typically source code/config files that should not be ignored unless they contain generated content or sensitive data. Since there's no indication this is a generated or sensitive file, and no other build artifacts or dependencies are present, this should not be ignored.
+
+```
+
 ```

@@ -1,32 +1,5 @@
-```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-*.map
+(button-style-9472.css is a source file, so no ignores needed)
 
-# Dependencies
-node_modules/
+```text
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Build directories
-dist/
-build/
-target/
 ```

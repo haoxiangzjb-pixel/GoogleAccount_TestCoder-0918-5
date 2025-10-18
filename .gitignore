@@ -1,11 +1,9 @@
 ```
-# XML files
-*.xml
-
-# Temp files
+#Temp files
 *.tmp
-*.temp
+tmp.*
 
-# Logs
-*.log
+#PHP specific
+*.php~
+*.php.bak
 ```

@@ -1,14 +1,25 @@
 ```
-# Compiled and build artifacts
-*.rs.bk
-target/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Dependencies
-Cargo.lock
+# Generated files
+*.so
+*.o
+*.a
+*.obj
+*.out
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
 
 # Environment
 .env
@@ -21,7 +32,18 @@ Cargo.lock
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```

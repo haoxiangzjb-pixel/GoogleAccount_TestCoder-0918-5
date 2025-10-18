@@ -1,18 +1,74 @@
 ```
-# Assembly files
-*.asm
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glg
+*.glsdefs
+*.xdv
+*~
 
-# Editors
-.vscode/
-.idea/
+# LaTeX-specific temp files
+*.backup
+*.bak
+*.tmp
+
+# TeXstudio files
+*.ts
+*.txsprofile
+*.tex.backup
+
+# TeXmaker files
+*.tex.bak
+
+# Vim swap files
+*.swp
+*.swo
+*.swn
+
+# Emacs backup files
+*~
+\#*\#
+\.emacs.desktop
+\.emacs.desktop.lock
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```

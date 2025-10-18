@@ -1,4 +1,1 @@
-```
-# Compiled and binary files
-*.ex
-```
+Nothing should be ignored since the added file 'emuvejxi.erl' is a source code file (.erl extension indicates Erlang source code), and there are no build artifacts, dependencies, or temporary files in the changes.

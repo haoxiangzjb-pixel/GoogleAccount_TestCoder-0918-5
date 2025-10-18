@@ -1,34 +1,30 @@
 ```
-# Compiled files
-*.mlc
-*.cmi
-*.cmo
-*.cmx
-*.o
-
-# Dune build artifacts
-_build/
-_dune/
-.dune/
-
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temporary files
+*.tmp
+*.gql
 
 # Logs and temp files
 *.log
-*.tmp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
 ```

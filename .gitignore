@@ -1,3 +1,35 @@
-Nothing should be ignored in this case, as the only change is adding a README file which is a source/config file. The added file 'README_project_guide.md' is a markdown documentation file that should be tracked in version control.
+```
+# Executables
+hello_nim_fa501982
 
-(empty output)
+# Nim build artifacts
+*.nim.c
+*.nim.cpp
+*.o
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+nimcache/
+.nimcache/
+build/
+dist/
+
+# Temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+```

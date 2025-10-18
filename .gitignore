@@ -1,25 +1,5 @@
-```gitignore
-# PowerShell related
-UserInfo_*.ps1
+(focus-input-directive.vue is a source file, so no ignores needed)
 
-# Scripts
-*.sh
+```vue
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```

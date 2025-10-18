@@ -1,3 +1,18 @@
 ```
-*.html
+# Compiled files
+*.bas
+
+# Editor/IDE files
+*.tmp
+*.swp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

@@ -1,7 +1,21 @@
 ```
 # Compiled and build artifacts
-*.ex
-*.exs
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+
+# Dependencies
+deps/
+.rebar3/
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log

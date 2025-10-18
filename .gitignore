@@ -1,34 +1,33 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+```julia
+# Julia-specific ignores
+*.jl.c
+*.jl.so
+*.jl.dylib
+*.jl.dll
+*.ji
+*.mem
 
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build artifacts
+build/
+dist/
+lib/
+deps/
 
 # Environment
-.env
-.env.local
-*.env.*
+.julia/
+.Julia_env/
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Rust-specific
-**/target/
-Cargo.lock
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```

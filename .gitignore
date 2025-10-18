@@ -1,17 +1,4 @@
 ```
-#Temp files
-*.tmp
-tmp.*
-
-#Environment
-.env
-.env.local
-.env.*
-
-#Editors
-.vscode/
-.idea/
-
-#Logs
-*.log
+# Build system
+Makefile
 ```

@@ -1,75 +1,25 @@
-```
-# Compiled and build artifacts
-*.dll
-*.exe
-*.pdb
-*.so
-*.dylib
-*.class
-*.o
-*.obj
-*.out
+```gitignore
+# PowerShell related
+UserInfo_*.ps1
 
-# .NET specific
-bin/
-obj/
-*.runtimeconfig.json
-*.deps.json
-*.AssemblyAttributes.fs
-*.Up2Date
-*.AssemblyInfo.fs
-*.AssemblyInfoInputs.cache
-*.assets.cache
-*.FileListAbsolute.txt
-*.genruntimeconfig.cache
-*.nuspec
-*.nupkg
-
-# Dependencies
-packages/
-node_modules/
-vendor/
+# Scripts
+*.sh
 
 # Logs and temp files
 *.log
 *.tmp
-*.temp
-*.cache
+*.swp
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.zip
-
-# Testing
-*.pytest_cache/
-.mypy_cache/
-
-# F# specific
-*.fsproj.nuget.dgspec.json
-*.fsproj.nuget.g.props
-*.fsproj.nuget.g.targets
-project.assets.json
-project.nuget.cache
 ```

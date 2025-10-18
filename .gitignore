@@ -1,50 +1,40 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
-*.log
-
 # Temporary files
+*.txt
 *.tmp
-*.swp
-*.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Python
+__pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Build/dist directories
-dist/
-build/
-*.egg-info/
-
-# Coverage reports
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
-htmlcov/
-coverage/
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
 .pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# PowerShell
+*.tmp
 
 # OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```

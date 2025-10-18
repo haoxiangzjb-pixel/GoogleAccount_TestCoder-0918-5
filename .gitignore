@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added file 'Ubtm99La.rb' is a source code file (.rb extension) which should not be ignored.
+```
+# Zig installation directories
+zig-install/
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+```

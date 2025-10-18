@@ -1,11 +1,15 @@
-```
-# Compiled files
-*.plc
-*.plx
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Generated Lua files
+*.lua
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -15,31 +19,31 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Dependency directories
+.venv/
+venv/
 node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-*.o
-*.obj
-*.a
-*.lib
-*.class
-*.jar
-*.war
-*.ear
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
 *.tgz
 *.bz2
 *.xz
@@ -59,43 +63,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Build directories
-dist/
-build/
-target/
-tmp/
-temp/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.env/
-
-# IDE specific
-.vs/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.nyc_output/
-coverage-final.json
-
-# OS generated
-.DS_Store
-ehthumbs.db
-Icon?
-Thumbs.db
-*:*
 ```

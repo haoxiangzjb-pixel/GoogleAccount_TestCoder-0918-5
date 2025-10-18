@@ -1,1 +1,46 @@
-(random_page_12345.html is a source file, not a build artifact or temp file, so nothing should be ignored)
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.out
+*.so
+*.dll
+*.dylib
+*.tar.gz
+
+# Build artifacts
+build/
+dist/
+lib/
+deps/
+
+# Package manager
+.julia/
+Pkg.add()
+Manifest.toml
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+```

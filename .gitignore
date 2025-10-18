@@ -1,58 +1,29 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-build/
-dist/
-
-# Dependencies
-.gradle/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
+# Compiled Python files
 *.pyc
-*.pyo
-.Python
-*.so
-*.egg
-*.egg-info/
-.eggs/
+__pycache__/
 
-# Java specific
-*.jar
-*.war
-*.ear
-!*.gradle
+# Temporary filtered data files
+filtered_data_*.py
 
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
 ```

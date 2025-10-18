@@ -1,35 +1,29 @@
 ```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
+
 # Dependencies
-.dart_tool/
-.build/
-dist/
+.terraform.lock.hcl
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python artifacts (if any Python files exist)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Other common ignores
+# OS
 .DS_Store
 Thumbs.db
 ```

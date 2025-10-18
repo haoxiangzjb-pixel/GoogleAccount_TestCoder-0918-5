@@ -1,1 +1,4 @@
-(empty)
+```bash
+# PowerShell session files
+user_info_*.ps1
+```

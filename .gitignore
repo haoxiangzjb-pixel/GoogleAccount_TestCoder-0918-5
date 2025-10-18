@@ -1,3 +1,1 @@
-(view_408fde8648904ecd.py is a source file, not a build artifact or dependency, so no ignores needed)
-
-(empty)
+Nothing should be ignored since only a Ruby source file (.rb) was added without any build artifacts, dependencies, or temporary files.

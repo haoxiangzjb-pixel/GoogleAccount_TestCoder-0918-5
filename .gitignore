@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source file (.r) was added.
+Nothing to ignore - the change list contains only a source code file (.zig) without any build artifacts, dependencies, or temporary files.

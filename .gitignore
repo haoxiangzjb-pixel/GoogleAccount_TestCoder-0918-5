@@ -1,3 +1,26 @@
-(dot_product.f is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-(empty output)
+# Dependencies
+dist/
+build/
+cabal-dist/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```

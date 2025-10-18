@@ -1,0 +1,10 @@
+2023-10-01 10:00:01 INFO Application started
+2023-10-01 10:05:23 ERROR Database connection failed
+2023-10-01 10:06:45 INFO User login successful
+2023-10-01 10:07:12 ERROR Invalid credentials provided
+2023-10-01 10:08:30 WARNING Low disk space
+2023-10-01 10:09:45 ERROR File not found
+2023-10-01 10:10:01 INFO Backup completed
+2023-10-01 10:11:20 CRITICAL System failure
+2023-10-01 10:12:30 INFO Service restarted
+2023-10-01 10:13:45 ERROR Timeout occurred

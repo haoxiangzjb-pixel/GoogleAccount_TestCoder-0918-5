@@ -1,51 +1,119 @@
 ```
-# Compiled Python files
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.blif
+*.eblif
+*.sv
+*.v
+*.vl
+*.vlib
+*.vo
+*.vpi
+*.vpd
+*.fst
+*.lxt
+*.lxt2
+*.lx2
+*.gtkw
+*.dump
+*.trn
+*.sim
+*.bin
+*.hex
+*.mem
+*.dat
+*.txt
+*.log
+*.tmp
+*.bak
+*.~
+*~
 *.pyc
-__pycache__/
+*.pyo
+*.pyd
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.out
 
-# Virtual environments
+# Dependencies
+node_modules/
 venv/
 .venv/
-env/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+
+# Build directories
+build/
+dist/
+target/
+.DS_Store
+Thumbs.db
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage reports
-.coverage
+# Logs
+*.log
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
 
-# Python cache
-*.pyc
+# Python specific
 __pycache__/
-*.pyo
-*.pyd
-
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
-.eggs/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+venv/
+ENV/
+.ENV/
 pip-log.txt
 pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.gcov
+*.lcov
+*.lst
+*.s
+*.S
 
-# Testing
-.pytest_cache/
-.mypy_cache/
+# Verilog/VHDL specific
+*.vcd
+*.vvp
+*.blif
+*.eblif
+*.sv
+*.v
+*.vl
+*.vlib
+*.vo
+*.vpi
+*.vpd
+*.fst
+*.lxt
+*.lxt2
+*.lx2
+*.gtkw
+*.dump
+*.trn
+*.sim
 ```

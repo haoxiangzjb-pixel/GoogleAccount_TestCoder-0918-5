@@ -1,35 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Zig build artifacts
+zig-cache/
+zig-out/
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.zig-cache/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-build/
-dist/
-target/
-
-# Package management
-*.tar.gz
-*.zip
-*.gz
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 ```

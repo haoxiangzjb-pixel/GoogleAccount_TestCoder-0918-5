@@ -1,33 +1,12 @@
 ```
-# Puppet-specific ignores
-*.pp.bak
-*.rb.bak
-.rpmmacros
-*.spec
-pkg/
-*.tar.gz
-
-# Dependencies
-modules/
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.ex~
 
 # Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs and temp files
+*.tmp
+*.log
 ```

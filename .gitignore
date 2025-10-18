@@ -1,60 +1,30 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
+# Temporary shell scripts
+*.sh
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
 
-# Distribution artifacts
+# Build artifacts
 dist/
 build/
 target/
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Go specific
-*.exe
-*.dll
-*.so
-*.dylib
-*.test
-
-# Node.js specific
-node_modules/
-
-# Virtual environments
-venv/
-.venv/
-.env/
-
-# System files
-.DS_Store
-Thumbs.db
 ```

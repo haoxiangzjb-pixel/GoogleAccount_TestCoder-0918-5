@@ -1,3 +1,37 @@
-The added file `"nodejs-deployment-$(openssl` appears to be a malformed or incomplete filename that doesn't match any standard patterns requiring gitignore rules. Since there are no clear build artifacts, dependency directories, or other ignorable files in the changes, and the current .gitignore is empty, no additions are needed.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
 
-(empty — output nothing)
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
+*.pyo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

@@ -1,8 +1,5 @@
-```
-# Kubernetes manifests
-*.yaml
-*.yml
+(index.html is a source file, so no .gitignore content needed)
 
-# If this is a Kubernetes deployment file, we might want to keep it
-# But if it contains generated/cluster-specific info, it should be ignored
+```html
+
 ```

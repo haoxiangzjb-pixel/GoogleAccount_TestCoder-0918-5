@@ -1,3 +1,7 @@
-(button-style-23847.css is a source file, so it should not be added to .gitignore)
+```xml
+# XML files that appear to be build artifacts or temporary files
+*.xml
 
-Nothing to output.
+# If these are build artifacts, ignore them
+9e0965ae78239bcd.xml
+```

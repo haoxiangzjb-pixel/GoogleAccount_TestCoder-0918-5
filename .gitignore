@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file `demo_script_12345.groovy` is a source code file that should be tracked in version control.

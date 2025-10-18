@@ -1,16 +1,16 @@
 ```
 # Compiled and build artifacts
-*.mlc
-*.cmi
-*.cmo
-*.cmx
-*.o
-*.obj
+*.class
+*.jar
+*.war
+*.ear
+*.scala_bak
+*.sc_bak
 
 # Dependencies
-_dune/
-.opam/
-esy.lock/
+target/
+lib_managed/
+project/target/
 
 # Logs and temp files
 *.log
@@ -21,9 +21,43 @@ esy.lock/
 .vscode/
 .idea/
 
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.out
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.noserc
+.pytest_cache/
+.mypy_cache/
+
+# Node (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
 ```

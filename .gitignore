@@ -1,3 +1,40 @@
-(view_408fde8648904ecd.py is a source file, not a build artifact or dependency, so no ignores needed)
+```
+# Logs and temp files
+*.log
 
-(empty)
+# Go-specific ignores
+*.o
+*.a
+*.so
+*.exe
+*.dll
+*.out
+*.obj
+
+# Dependencies
+vendor/
+go.sum
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+```

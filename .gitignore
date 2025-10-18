@@ -1,1 +1,39 @@
-Nothing should be ignored based on the provided file changes. The added file `db_connect_078aec2d67d6.php` appears to be a PHP source code file, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.pem
+*.key
+*.crt
+*.cert
+
+# Dependencies
+.pub/
+.dart_tool/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

@@ -1,25 +1,25 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Puppet-specific ignores
+*.pp.bak
+*.rb.bak
+.rpmmacros
+*.spec
+pkg/
+*.tar.gz
 
-# Testing
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
+# Dependencies
+modules/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
-.venv/
-venv/
 .env
 .env.local
 *.env.*
-
-# Logs
-*.log
 
 # Editors
 .vscode/
@@ -27,7 +27,7 @@ venv/
 *.swp
 *.swo
 
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```

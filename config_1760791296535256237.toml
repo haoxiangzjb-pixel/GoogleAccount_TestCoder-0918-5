@@ -1,0 +1,32 @@
+# Application Configuration
+title = "My Application Configuration"
+
+[server]
+host = "localhost"
+port = 8080
+debug = true
+max_connections = 100
+
+[database]
+name = "myapp_db"
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret123"
+ssl_enabled = false
+
+[logging]
+level = "info"
+format = "json"
+output = "file"
+
+[features]
+enable_cache = true
+enable_auth = true
+enable_api = true
+api_version = "v1"
+
+[paths]
+data_dir = "/var/data"
+log_dir = "/var/log"
+temp_dir = "/tmp"

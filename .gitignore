@@ -1,36 +1,30 @@
 ```
-# XML files
-*.xml
-
-# Temporary files
-*.tmp
-*.temp
+# Environment files
+.env
+.env.local
+.env.*
 
 # Logs
 *.log
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor files
-.vscode/
-.idea/
+# Temporary files
+*.tmp
 *.swp
 *.swo
 
-# Dependencies
-node_modules/
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.Python
+*.so
 
 # Build artifacts
-dist/
-build/
-target/
 *.o
 *.obj
 *.exe
@@ -39,10 +33,19 @@ target/
 *.a
 *.out
 
-# Coverage
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip

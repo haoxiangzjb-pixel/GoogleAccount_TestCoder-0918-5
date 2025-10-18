@@ -1,4 +1,27 @@
+```bash
+# Temporary shell scripts
+*.sh~
+
+# Backup files
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
-# Generated from detected file changes
-*.json
-```
+
+Wait, let me reconsider. The added files are shell scripts (.sh files) which are source code, not build artifacts or temporary files. There are no build artifacts, dependency directories, or other files that need to be ignored in the change list.
+
+(empty — output nothing)

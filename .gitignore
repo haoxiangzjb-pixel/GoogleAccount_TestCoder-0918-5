@@ -1,35 +1,48 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```fsharp
+# Bytecode and compiled files
+*.fsi
+*.fsx
+*.fsscript
+*.fsproj.user
+*.fsproj.useros
+*.fsproj.usersettings
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Build output
+bin/
+obj/
+out/
+
+# Dependencies
+.paket/
+packages/
+
+# Editor/IDE
+.vs/
+.vshost/
+.useros
+.usersettings
+*.userprefs
 
 # Logs
 *.log
 
 # Temporary files
 *.tmp
-*.swp
+*.temp
+*.cache
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
+# Coverage and testing
 coverage/
 htmlcov/
 .coverage
+*.coverage
 
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

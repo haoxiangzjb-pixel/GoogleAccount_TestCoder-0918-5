@@ -1,5 +1,15 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```

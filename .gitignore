@@ -1,35 +1,57 @@
 ```
-# Dependencies
-.dart_tool/
-.build/
-dist/
+# Puppet-related ignores
+*.pp.bak
+*.pp~
 
-# Environment
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python artifacts (if any Python files exist)
+# Python specific
+.mypy_cache/
+.pytest_cache/
 *.pyc
-__pycache__/
 *.pyo
-*.pyd
-
-# Other common ignores
-.DS_Store
-Thumbs.db
+*~
 ```

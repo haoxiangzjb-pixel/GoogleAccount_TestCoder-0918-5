@@ -1,36 +1,31 @@
 ```
-# Compiled and build artifacts
+# Julia dependencies and build artifacts
+julia-1.9.3/
+*.ji
+*.so
+*.dll
+*.dylib
+
+# Compiled files
 *.o
 *.obj
-*.class
-*.pyc
-__pycache__/
+*.out
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Documentation and compiled assets
+share/doc/julia/html/
+share/julia/compiled/
 
 # System files
-.DS_Store
-Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
 
 # Compressed files
 *.zip

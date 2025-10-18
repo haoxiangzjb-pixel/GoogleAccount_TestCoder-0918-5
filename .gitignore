@@ -1,26 +1,25 @@
 ```
-# Build artifacts
-zig-cache/
+# Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.out
+*.hi
 
 # Dependencies
-.zig-cache/
-zig-*/
+cabal/
+dist/
+dist-newstyle/
+.stack-work/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

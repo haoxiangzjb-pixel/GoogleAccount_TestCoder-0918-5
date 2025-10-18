@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `d6l1u2qt.yml` is a YAML configuration file which should typically be tracked in version control unless it contains sensitive information (which is not indicated here).
+```
+# Configuration files
+*.toml
+```

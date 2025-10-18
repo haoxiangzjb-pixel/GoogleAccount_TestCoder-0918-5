@@ -1,4 +1,17 @@
 ```
 # Compiled files
-*.fs
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```

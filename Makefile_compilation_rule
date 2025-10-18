@@ -1,0 +1,12 @@
+# Makefile для компиляции программы на C
+CC = gcc
+CFLAGS = -Wall -g
+
+# Замените 'program' на имя вашей программы
+program: program.c
+	$(CC) $(CFLAGS) -o program program.c
+
+clean:
+	rm -f program
+
+.PHONY: clean

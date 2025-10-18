@@ -1,3 +1,31 @@
-(random-profile-1760755290.ts and user-profile.component.ts are source code files, no build artifacts, dependencies, or temp files in the changes)
+```
+# PowerShell cache and temp files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.pssc
+*.psrc
+*.clixml
 
-(empty — output nothing)
+# PowerShell session and history
+*-history.txt
+*-session.xml
+
+# Windows PowerShell temp files
+~$*.ps1
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# System files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+```

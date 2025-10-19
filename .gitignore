@@ -1,19 +1,16 @@
 ```
-# Build artifacts
-zig-cache/
-*.o
-*.obj
-*.exe
-*.out
+# Serverless framework
+.serverless/
+.sls/
+.sls-local/
+.sls-build/
 
 # Dependencies
-.zig-cache/
-zig-*/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -23,4 +20,8 @@ zig-*/
 # Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

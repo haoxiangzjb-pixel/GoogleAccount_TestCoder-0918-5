@@ -1,15 +1,9 @@
-defmodule GreetingModule do
-  @doc """
-  Функция приветствия, которая возвращает приветственное сообщение.
-  """
-  def greet(name) do
-    "Привет, #{name}!"
+defmodule Greeting do
+  def hello(name) do
+    IO.puts "Hello, #{name}!"
   end
 
-  @doc """
-  Функция приветствия без параметров, возвращает общее приветствие.
-  """
-  def greet do
-    "Привет, мир!"
+  def hello do
+    IO.puts "Hello, World!"
   end
 end

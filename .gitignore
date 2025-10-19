@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file 'LoginForm.vue' is a source code file that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+
+# TeXstudio and other LaTeX editors
+*.fls
+*.fdb_latexmk
+*.synctex(busy)
+*.synctex.gz(busy)
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+```

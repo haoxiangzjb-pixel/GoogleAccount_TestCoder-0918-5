@@ -1,17 +1,1 @@
-```
-#Temp files
-*.tmp
-tmp.*
-
-#Environment
-.env
-.env.local
-.env.*
-
-#Editors
-.vscode/
-.idea/
-
-#Logs
-*.log
-```
+Nothing to ignore - the added file 'ddpy1zuptq.py' is a source code file that should be tracked in version control.

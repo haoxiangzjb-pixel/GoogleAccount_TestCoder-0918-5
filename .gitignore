@@ -1,9 +1,21 @@
 ```
-#Temp files
-*.tmp
-tmp.*
+# Swap result files
+swap_result_*.txt
 
-#PHP specific
-*.php~
-*.php.bak
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
 ```

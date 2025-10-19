@@ -1,12 +1,11 @@
 ```
-# Ada build artifacts
-*.adb~
-*.o
-*.ali
-*.out
-
-# Dependencies
-lib/
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tf.json
+*.lock.hcl
 
 # Logs and temp files
 *.log
@@ -21,4 +20,8 @@ lib/
 # Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

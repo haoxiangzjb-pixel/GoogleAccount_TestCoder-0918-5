@@ -1,46 +1,13 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
+# Dart tooling
+.dart_tool/
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
+# Dependencies
+.dart_tool/package_config.json
+.dart_tool/package_graph.json
 
-# Editors and IDEs
-.vscode/
-.idea/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Node.js
-node_modules/
-
-# Build and distribution
-dist/
-build/
-target/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Pub artifacts
+pubspec.lock
 
 # Compressed files
 *.zip
@@ -65,9 +32,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
-.gradle/
 ```

@@ -1,1 +1,29 @@
-Nothing needs to be ignored since only a markdown file (.md) was added, which is a source/config file and should not be ignored.
+```
+# SQL query files (if they are auto-generated)
+*.sql
+
+# Database related
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

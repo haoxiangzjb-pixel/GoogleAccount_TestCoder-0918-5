@@ -1,1 +1,7 @@
-(circle_area_1013.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# XML files that might be generated or temporary
+*.xml
+
+# If this is a specific student file that gets generated, ignore all similar files
+student_*.xml
+```

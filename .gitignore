@@ -1,7 +1,12 @@
 ```
-# XML files that might be generated/config files
-*.xml
+# Compiled and build artifacts
+*.bas~
 
-# If these are build artifacts or generated files, ignore them
-6049e1f116959a04.xml
+# Editor/IDE files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 ```

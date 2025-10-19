@@ -1,1 +1,17 @@
-(empty)
+```
+# Build artifacts
+*.o
+*.obj
+*.out
+
+# Temp files
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+```

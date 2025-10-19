@@ -1,26 +1,10 @@
 ```
-# Build artifacts
-zig-cache/
-*.o
-*.obj
-*.exe
-*.out
+# XML files (build artifacts or generated)
+*.xml
 
-# Dependencies
-.zig-cache/
-zig-*/
-
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```

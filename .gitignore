@@ -1,24 +1,3 @@
-```
-#Temp files
-*.tmp
-*.temp
-tmp.*
+(binary_classifier_model.py and tsu9zyvt43.py are Python source files, which should not be ignored)
 
-#Logs
-*.log
-
-#Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-#System files
-.DS_Store
-Thumbs.db
-
-#Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)

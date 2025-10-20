@@ -1,7 +1,5 @@
-```
-# Executables
-find_max
+(groovy_closure_ObaqGC.groovy is a source code file, so no .gitignore rules needed)
 
-# Text result files
-*.txt
+```gitignore
+
 ```

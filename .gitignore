@@ -1,27 +1,37 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+*.o
+*.obj
 
-# Dependencies
-deps/
+# OCaml dependency directories
+_dbuild/
+.opam/
+esy.lock/
 
-# Logs and temp files
-*.log
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```

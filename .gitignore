@@ -1,5 +1,28 @@
 ```
-#Temp files
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+*.map
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.nyc_output/
 ```

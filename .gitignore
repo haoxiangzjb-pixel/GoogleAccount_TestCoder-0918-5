@@ -1,31 +1,37 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Package manager
-package-lock.json
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
-# Logs
-*.log
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Temporary files
-*.tmp
-*.swp
-
-# Editor/IDE
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Python
+# Python specific
 __pycache__/
 *.pyc
 *.pyo
@@ -37,44 +43,49 @@ venv/
 pip-log.txt
 pip-delete-this-directory.txt
 .tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/refs/heads/*
-!.git/refs/heads/main
-!.git/refs/heads/master
-!.git/refs/heads/develop
-!.git/refs/heads/dev
-!.git/refs/heads/staging
-!.git/refs/heads/production
-!.git/refs/heads/feature/*
-!.git/refs/heads/bugfix/*
-!.git/refs/heads/hotfix/*
-!.git/refs/heads/release/*
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
 
-# Build results
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
 dist/
 build/
-*.dmg
-*.iso
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+*.tar.gz
+target/
+.gradle/
+build/
+
+# C/C++ specific
+*.o
+*.a
 *.so
 *.dll
 *.exe
 *.out
-*.o
 *.obj
-*.a
-*.lib
-*.dylib
-*.jar
-*.war
+
+# Rust specific
+target/
+Cargo.lock
+
+# Compressed files
 *.zip
-*.tar
 *.gz
+*.tar
+*.tgz
 *.bz2
 *.xz
 *.7z
@@ -89,77 +100,12 @@ build/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Testing
-coverage/
-htmlcov/
-*.coverage
-.coverage.*
-
-# CI/CD
-.github/
-.gitlab/
-
-# Documentation
-docs/_build/
-*.pdf
-*.html
-
-# Node.js
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-jspm_packages/
-
-# Bower
-bower_components/
-
-# Grunt
-.grunt
-
-# Gulp
-.gulp
-gulpfile.js
-
-# Webpack
-webpack.config.js
-
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
-
-# Sensitive
-config/secrets.yml
-*.key
-*.pem
-*.crt
-*.cert
-*.p12
-*.pfx
-*.p7b
-*.p7c
-*.p7s
-*.crl
-*.der
-*.csr
-*.key
-*.pem
-*.crt
-*.cer
-*.p12
-*.pfx
-*.p7b
-*.p7c
-*.p7s
-*.crl
-*.der
-*.csr
+# System files
+.DS_Store
+Thumbs.db
 ```

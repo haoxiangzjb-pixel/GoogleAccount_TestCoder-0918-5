@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `scraper_4lrqttnn.py` is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The added files (`disk_check_188d1ce8.sh` and `disk_usage_check.sh`) are shell script source files that should be tracked in version control.

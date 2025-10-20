@@ -1,11 +1,53 @@
 ```
-# Temp files
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.a
+*.dylib
+*.so
+*.bundle
+
+# Dependencies
+Pods/
+Carthage/
+.swiftPM/
+build/
+.products/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+*.playground/
+DerivedData/
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Makefile artifacts
-*.mk
+# System files
+.DS_Store
+Thumbs.db
 
-# Logs
-*.log
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 ```

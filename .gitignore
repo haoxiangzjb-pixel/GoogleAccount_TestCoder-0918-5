@@ -1,15 +1,10 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
+# Compiled Python files
+*.pyc
+__pycache__/
 
-# Dependencies
-Packages/
-.build/
-DerivedData/
+# Generated files
+filtered_data_*.py
 
 # Logs and temp files
 *.log
@@ -19,15 +14,18 @@ DerivedData/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```

@@ -1,1 +1,35 @@
-Nothing should be ignored in this case. The added file `circle_area.lua` is a source code file that should be tracked in version control. There are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
+```perl
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pm
+
+# Dependencies
+cpanfile/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# System files
+.DS_Store
+Thumbs.db
+```

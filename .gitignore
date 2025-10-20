@@ -1,1 +1,14 @@
-Nothing to output - the added file 'LoginForm_9274.vue' is a source code file and should not be ignored.
+```
+# VBA specific ignores
+*.bas~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```

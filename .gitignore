@@ -1,13 +1,13 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# Docker-related
+*Dockerfile*
 
-# Logs and temp files
+# Temporary and build files
 *.tmp
-*.swp
+*.temp
 *.log
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
@@ -15,17 +15,8 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup and swap files
-*~
-*.bak
-*.backup
-
-# Perl-specific
-*.al
-*.bs
-*.ix
-*.x
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

@@ -1,19 +1,19 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```yaml
+# YAML files that might be temporary or generated
+*.yml
+*.yaml
 
-# Logs and temp files
+# If these are Ansible playbooks, ignore common Ansible artifacts
+*.retry
 *.log
+
+# Temporary and backup files
 *.tmp
-*.swp
+*.bak
+*~
+.swp
+.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Local configuration files
+.local
 ```

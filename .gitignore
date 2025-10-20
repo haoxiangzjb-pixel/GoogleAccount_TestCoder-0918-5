@@ -1,37 +1,33 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Erlang/OTP specific ignores
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.plt
+.erlang.cookie
+ebin/
+logs/
 
 # Dependencies
-.nimble/
-nimcache/
+rebar3
+_rebuild/
+_build/
+deps/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 ```

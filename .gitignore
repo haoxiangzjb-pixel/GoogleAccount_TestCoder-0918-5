@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes, as they only contain Lua source files (.lua) which are source code files that should be tracked in version control.
+```
+# Configuration and deployment files only - no build artifacts, dependencies, or temp files detected
+# Current changes: nginx-deployment.yaml (configuration file)
+# No ignores needed for this change set
+```

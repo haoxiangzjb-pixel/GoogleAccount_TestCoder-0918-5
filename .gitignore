@@ -1,4 +1,11 @@
 ```
+# Temp files
 *.tmp
-*.pl
+*.swp
+
+# Makefile artifacts
+*.mk
+
+# Logs
+*.log
 ```

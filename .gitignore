@@ -1,7 +1,1 @@
-```
-# Log files
-*.log
-
-# Temporary parser files
-parser_*.pl
-```
+Nothing should be ignored based on the provided file changes. The added file 'WelcomeMessage.jsx' is a source code file that should be tracked in version control.

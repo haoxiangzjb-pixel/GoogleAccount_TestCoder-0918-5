@@ -1,41 +1,23 @@
 ```
-# Configuration and test files
-*.yml
-*.yaml
+# Compiled files
+*.pl~
 
-# Environment files
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.gitlab-ci.yml
-test_config_*.yml
+# System files
+.DS_Store
+Thumbs.db
 ```

@@ -1,4 +1,28 @@
 ```
-# CI/CD
-.github/workflows/
+# Julia specific
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.a
+*.jl.lib
+
+# Dependencies
+.julia/
+deps/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.julia/config/
+.julia/logs/
+.julia/packages/
+.julia/registries/
+.julia/artifacts/
 ```

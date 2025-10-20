@@ -1,24 +1,17 @@
 ```
-# Go build artifacts
-*.o
-*.a
-*.so
-*.exe
-*.dll
-*.out
+# Compiled and build artifacts
+*.vcd
+*.pb
 
-# Go cache and build directories
-go/pkg/
-go/build/
-*.mod
-*.sum
-
-# Dependencies
-vendor/
+# Dependencies and build directories
+build/
+dist/
+target/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -28,10 +21,4 @@ vendor/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```

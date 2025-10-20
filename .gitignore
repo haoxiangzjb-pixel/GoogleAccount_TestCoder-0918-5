@@ -1,9 +1,1 @@
-```
-# Backup and temporary files
-*backup_*.sh
-*.bak
-*.tmp
-
-# Test files
-testfile.txt.bak
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'adder_4bit.v' is a source code file (Verilog) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.

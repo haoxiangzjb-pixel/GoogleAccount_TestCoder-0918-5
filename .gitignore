@@ -1,1 +1,22 @@
-(empty)
+```
+# F#/.NET build artifacts
+**/obj/
+**/bin/
+*.fsproj.nuget.dgspec.json
+*.fsproj.nuget.g.props
+*.fsproj.nuget.g.targets
+project.assets.json
+project.nuget.cache
+*.AssemblyInfo.fs
+*.AssemblyAttributes.fs
+*.AssemblyInfoInputs.cache
+*.assets.cache
+*.CoreCompileInputs.cache
+
+# Output files
+*.txt
+
+# Dependencies
+packages/
+.nuget/
+```

@@ -1,4 +1,4 @@
 ```
-# Generated from file changes
-OrderStatus_*.ts
+# Temporary/Dynamic files
+*_*.dart
 ```

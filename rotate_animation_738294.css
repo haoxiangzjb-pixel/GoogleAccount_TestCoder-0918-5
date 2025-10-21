@@ -1,0 +1,59 @@
+/* CSS Animation for Rotation Effect */
+
+/* Define the rotation animation */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative animation with smoother easing */
+@keyframes smoothRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply rotation animation to any element with rotate class */
+.rotate-element {
+  animation: rotate 2s linear infinite;
+}
+
+/* Alternative with smoother easing and customizable duration */
+.smooth-rotate {
+  animation: smoothRotate 3s ease-in-out infinite;
+}
+
+/* Example usage for a rotating square */
+.rotating-square {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  margin: 50px auto;
+  animation: rotate 4s linear infinite;
+}
+
+/* Example usage for a rotating circle */
+.rotating-circle {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  border-radius: 50%;
+  margin: 50px auto;
+  animation: smoothRotate 2.5s ease-in-out infinite;
+}
+
+/* Example with hover effect to pause rotation */
+.interactive-rotate {
+  animation: rotate 2s linear infinite;
+}
+
+.interactive-rotate:hover {
+  animation-play-state: paused;
+}

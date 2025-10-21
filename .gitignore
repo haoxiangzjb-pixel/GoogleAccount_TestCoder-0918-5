@@ -1,66 +1,92 @@
-```
-# Python
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Dependencies
+node_modules/
 venv/
 .venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+.env/
+.env.local
+.env.*
+.julia/
+.julia-*
+.julia_packages/
+.julia_cache/
+.julia_log/
+.julia_tmp/
+target/
+.build/
+.zig/
+zig/
+zig-cache/
+zig-out/
+.build/
+.build-cache/
+.build-temp/
 
-# Distribution / packaging
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# IDE
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
+*.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# OS
 .DS_Store
 Thumbs.db
 
-# Logs
-*.log
-
-# Coverage
+# Build and distribution directories
+dist/
+build/
 coverage/
 htmlcov/
 .coverage
-```
+.coverage.*
+.coverage.data
+.coverage.xml
+.coverage.json
+.coverage.lcov
+.coverage.out
+.coverage.report
+.coverage.stats
+.coverage.summary
+.coverage.html
+.coverage.xml
+.coverage.json
+.coverage.lcov
+.coverage.out
+.coverage.report
+.coverage.stats
+.coverage.summary
+.coverage.html

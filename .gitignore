@@ -1,48 +1,62 @@
-```fsharp
-# Bytecode and compiled files
-*.fsi
-*.fsx
-*.fsscript
-*.fsproj.user
-*.fsproj.useros
-*.fsproj.usersettings
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Build output
-bin/
-obj/
-out/
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# Dependencies
-.paket/
-packages/
-
-# Editor/IDE
-.vs/
-.vshost/
-.useros
-.usersettings
-*.userprefs
-
-# Logs
+#Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
 *.log
-
-# Temporary files
 *.tmp
-*.temp
-*.cache
 
-# Environment
+#Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
+#Coverage and test output
 coverage/
 htmlcov/
 .coverage
-*.coverage
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```

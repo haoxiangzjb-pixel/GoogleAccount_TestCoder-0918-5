@@ -1,5 +1,47 @@
-(groovy_closure_ObaqGC.groovy is a source code file, so no .gitignore rules needed)
+#Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
 
-```gitignore
+#Dependencies
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-```
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+
+#Environment files
+.env
+.env.local
+.env.*
+
+#Editors and IDEs
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db
+
+#Coverage and test reports
+coverage/
+htmlcov/
+.coverage

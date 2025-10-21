@@ -1,34 +1,60 @@
-```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.svg
-*.pdf
-
-# Temporary files
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+#Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+julia-*/
+zig*/
+#Logs and temp files
+*.log
 *.tmp
-*~
-```
-
-Wait, I need to reconsider. The PNG file is likely a generated plot/image that should be tracked since it's part of the R project output. Let me reconsider:
-
-```
-# R build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rproj
-
-# Temporary files
-*.tmp
-*~
-```
+*.swp
+*.swo
+#Environment files
+.env
+.env.local
+.env.*
+#Editors and IDEs
+.vscode/
+.idea/
+#System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+# Julia程序：创建矩阵并进行转置操作
+
+# 创建一个3x3的矩阵
+matrix = [1 2 3;
+          4 5 6;
+          7 8 9]
+
+println("原始矩阵:")
+display(matrix)
+
+# 进行转置操作
+transposed_matrix = transpose(matrix)
+# 或者使用 ' 运算符
+# transposed_matrix = matrix'
+
+println("\n转置后的矩阵:")
+display(transposed_matrix)
+
+# 创建一个随机矩阵示例
+random_matrix = rand(Int, 3, 4)  # 生成3x4的随机整数矩阵
+println("\n随机矩阵:")
+display(random_matrix)
+
+println("\n随机矩阵的转置:")
+display(transpose(random_matrix))

@@ -1,0 +1,24 @@
+# Application Configuration
+title = "My Application Settings"
+
+[database]
+host = "localhost"
+port = 5432
+username = "admin"
+password = "secret123"
+database_name = "myapp_db"
+
+[server]
+host = "0.0.0.0"
+port = 8080
+debug = true
+log_level = "info"
+
+[features]
+enable_cache = true
+max_connections = 100
+timeout_seconds = 30
+
+[authentication]
+jwt_secret = "your-secret-key"
+token_expiry_hours = 24

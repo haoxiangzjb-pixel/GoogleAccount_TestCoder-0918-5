@@ -1,66 +1,47 @@
-```
-# Elixir/Erlang specific ignores
-*.beam
-*.ez
-ebin/
-_build/
-deps/
-*.lock
-
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python (if mixed project)
-__pycache__/
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.nox/
-.pytest_cache/
-.mypy_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
+__pycache__/
+*.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.out
 *.class
+dist/
+build/
+target/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Dependencies
+.node_modules/
+.venv/
+venv/
+julia-*/
+zig*/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Compressed files
 *.zip
@@ -81,5 +62,7 @@ target/
 *.Z
 *.lz
 *.lzo
-
-```
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst

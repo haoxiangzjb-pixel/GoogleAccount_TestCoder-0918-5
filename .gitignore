@@ -1,4 +1,4 @@
-#Compiled and build artifacts
+# Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -31,7 +31,7 @@
 *.tar.xz
 *.tar.zst
 
-#Dependencies
+# Dependencies
 node_modules/
 venv/
 .venv/
@@ -45,7 +45,7 @@ target/
 julia-*/
 zig*/
 
-#Editors and IDEs
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
@@ -53,16 +53,16 @@ zig*/
 *.log
 *.tmp
 
-#Environment files
+# Environment files
 .env
 .env.local
 .env.*
 
-#System files
+# System files
 .DS_Store
 Thumbs.db
 
-#Coverage and test artifacts
+# Coverage and test reports
 coverage/
 htmlcov/
 .coverage

@@ -1,66 +1,18 @@
-```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-build/
-dist/
-target/
 *.class
-
-# Package managers
-node_modules/
-.npm/
-.yarn/
-.pnpm-store/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Python
-*.pyc
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-
-# Compression files
+*.jar
+dist/
+build/
+target/
 *.zip
 *.gz
 *.tar
@@ -83,4 +35,38 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.julia/
+.julia/
+julia-*/
+zig*/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Test and coverage
+.coverage
+coverage/
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db

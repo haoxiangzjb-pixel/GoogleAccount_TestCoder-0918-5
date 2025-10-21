@@ -1,53 +1,74 @@
-```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
+*.pyc
+__pycache__/
 *.o
-*.a
-*.dylib
+*.obj
+*.exe
+*.dll
 *.so
-*.bundle
+*.a
+*.out
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
 # Dependencies
-Pods/
-Carthage/
-.swiftPM/
-build/
-.products/
+node_modules/
+venv/
+.venv/
+.julia/
+.julia-*/
+.julia-*
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.xcuserstate
-xcuserdata/
-*.playground/
-DerivedData/
-
-# Environment
-.env
-.env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Editor/IDE
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-```
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+.coverage*
+
+# System files
+.DS_Store
+Thumbs.db

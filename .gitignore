@@ -1,41 +1,31 @@
-```gitignore
-# R build artifacts and cache
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rdb
-*.rdx
-*.so
-*.o
-
-# Plots and generated images
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.pdf
-*.svg
-
-# Temporary files
+.env.local
+*.swp
+*.swo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
 *.tmp
-*~
-```
-
-Wait, I need to reconsider. The PNG file is a source file in this case (bar_chart.png), not a build artifact, so it shouldn't be ignored. Let me revise:
-
-```gitignore
-# R build artifacts and cache
-.Rproj.user/
-.Rhistory
-.Rdata
-*.RData
-*.rdb
-*.rdx
-*.so
-*.o
-
-# Temporary files
-*.tmp
-*~
-```
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst

@@ -1,52 +1,11 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
+# Rust build artifacts
+target/
+
+# Logs and temp files
 *.log
-*.pot
-*.pyc
-*.pyo
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
+*.tmp
+*.swp
 
-# Database
-*.sqlite
-*.sqlite3
-*.db
-
-# Environment
-.env
-.env.local
-.env.dev
-.env.prod
-.env.*
-!*.env.example
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-```
+# Editors
+.vscode/
+.idea/

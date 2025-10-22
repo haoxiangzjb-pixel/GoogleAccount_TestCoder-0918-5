@@ -1,3 +1,65 @@
-(date-format.pipe.ts is a source file, and there are no build artifacts, dependencies, or temp files in the changes)
+# F# source files
+*.fsi
+*.fsx
+*.fsscript
 
-(empty — output nothing)
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+*.dll.config
+
+# Build artifacts
+bin/
+obj/
+*.Build.bat
+*.Build.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+packages/
+.nuget/
+.target/
+*.nupkg
+*.snk
+*.pfx
+*.cer
+*.pub
+*.key
+*.cert
+*.crt
+*.pem
+*.der
+*.jks
+*.keystore
+*.truststore
+*.pkcs12
+*.p12
+*.p8
+*.keychain
+*.pem
+*.jks
+*.keystore
+*.truststore
+*.pkcs12
+*.p12
+*.p8
+*.keychain

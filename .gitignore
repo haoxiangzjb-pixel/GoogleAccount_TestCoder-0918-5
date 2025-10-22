@@ -1,1 +1,64 @@
-Nothing should be ignored in this case, as only a Python source file (.py) was added and no build artifacts, dependencies, or temporary files are present in the changes.
+# Scala-specific ignores
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build tools
+.sbt/
+.project
+.scala_dependencies
+*.lock
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+lib/
+lib_managed/
+project/target/
+project/plugins/project/
+project/plugins/lib/
+project/plugins/lib_managed/
+target/
+scala-*/lib/
+scala-*/lib_managed/
+scala-*/project/target/
+scala-*/project/plugins/project/
+scala-*/project/plugins/lib/
+scala-*/project/plugins/lib_managed/
+scalacache/
+scalacache_managed/
+scalacache-target/
+scalacache-lib/
+scalacache-lib_managed/
+scalacache-project/target/
+scalacache-project/plugins/project/
+scalacache-project/plugins/lib/
+scalacache-project/plugins/lib_managed/
+scalacache-scala-*/lib/
+scalacache-scala-*/lib_managed/
+scalacache-scala-*/project/target/
+scalacache-scala-*/project/plugins/project/
+scalacache-scala-*/project/plugins/lib/
+scalacache-scala-*/project/plugins/lib_managed/

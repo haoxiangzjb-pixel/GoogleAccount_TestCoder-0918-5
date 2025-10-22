@@ -1,1 +1,19 @@
-(empty)
+# Temporary/Backup Files
+*.vba
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.tmp
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*

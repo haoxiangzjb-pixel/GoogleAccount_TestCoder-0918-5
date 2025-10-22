@@ -1,65 +1,27 @@
-# F# source files
-*.fsi
-*.fsx
-*.fsscript
-
-# Compiled binaries
+```
+#Compiled and build artifacts
+*.o
+*.obj
 *.exe
 *.dll
-*.pdb
-*.dll.config
-
-# Build artifacts
-bin/
-obj/
-*.Build.bat
-*.Build.sh
-
-# Logs and temp files
+*.so
+*.a
+*.out
+#Dependencies
+.venv/
+venv/
+node_modules/
+target/
+#Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-
-# IDE
-.vscode/
-.idea/
-
-# Environment
+#Environment
 .env
 .env.local
-.env.*
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Dependencies
-packages/
-.nuget/
-.target/
-*.nupkg
-*.snk
-*.pfx
-*.cer
-*.pub
-*.key
-*.cert
-*.crt
-*.pem
-*.der
-*.jks
-*.keystore
-*.truststore
-*.pkcs12
-*.p12
-*.p8
-*.keychain
-*.pem
-*.jks
-*.keystore
-*.truststore
-*.pkcs12
-*.p12
-*.p8
-*.keychain
+.env.
+#Editors
+.vscode/
+.idea/
+```

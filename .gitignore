@@ -1,14 +1,2 @@
-# Assembler files
-*.asm
-# Temporary files
-tmp.*
-# System files
-.DS_Store
-Thumbs.db
-# Logs
-*.log
-# Editors
-*.swp
-*.swo
-.vscode/
-.idea/
+```
+```

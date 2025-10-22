@@ -1,74 +1,66 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+#Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.synctex
-*.synctex(busy)
-*.nav
-*.snm
-*.vrb
-*.run.xml
-*.bcf
-*.ist
-*.glo
-*.gls
-*.acn
-*.acr
-*.alg
-*.glg
-*.glsdefs
-*.xdv
-*~
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# LaTeX-specific temp files
-*.backup
-*.bak
-*.tmp
+#Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
-# TeXstudio files
-*.ts
-*.txsprofile
-*.tex.backup
-
-# TeXmaker files
-*.tex.bak
-
-# Vim swap files
+#Editors and IDEs
+.vscode/
+.idea/
 *.swp
 *.swo
-*.swn
+*.log
+*.tmp
 
-# Emacs backup files
-*~
-\#*\#
-\.emacs.desktop
-\.emacs.desktop.lock
+#Environment files
+.env
+.env.local
+.env.*
 
-# Thumbnails
-Thumbs.db
-ehthumbs.db
-
-# OS generated files
+#System files
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
-```
+
+#Coverage and test output
+coverage/
+htmlcov/
+.coverage

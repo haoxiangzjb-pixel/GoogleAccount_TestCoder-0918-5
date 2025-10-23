@@ -1,29 +1,58 @@
-```
-# Compiled files
-*.mlc
-*.cmi
-*.cmo
-*.cmx
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+*.class
+*.jar
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Dune build artifacts
-_build/
-_dune/
-.dune/
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.julia/
+.julia-*/
+.jl/
+julia-*/
+zig*/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# OPAM local switch
-.opam/
-
-# Merlin configuration
-.merlin
-
-# Editor files
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# Logs and temp files
 *.log
 *.tmp
 
@@ -31,4 +60,13 @@ _dune/
 .env
 .env.local
 *.env.*
-```
+*.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db

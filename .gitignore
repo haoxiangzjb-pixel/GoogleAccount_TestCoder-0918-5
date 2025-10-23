@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -34,7 +30,6 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 #Dependencies
 node_modules/
 venv/
@@ -48,17 +43,21 @@ target/
 .gradle/
 julia-*/
 zig*/
-
 #Editors and IDEs
 .vscode/
 .idea/
-
+*.swp
+*.swo
+*.log
+*.tmp
 #Environment files
 .env
 .env.local
 .env.*
-
-#Coverage and test artifacts
+#System files
+.DS_Store
+Thumbs.db
+#Coverage and test output
 coverage/
 htmlcov/
 .coverage

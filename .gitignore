@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -34,7 +30,18 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.*
+.env.local
+.DS_Store
+Thumbs.db
+coverage/
+htmlcov/
+.coverage
 #Dependencies
 node_modules/
 venv/
@@ -46,19 +53,8 @@ build/
 .pytest_cache/
 target/
 .gradle/
-
 #Editors and IDEs
 .vscode/
 .idea/
-*.log
-*.tmp
-
-#Environment files
-.env
-.env.local
-.env.*
-
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+#Project-specific
+0df366a3c599e35f.graphql

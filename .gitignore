@@ -1,60 +1,26 @@
-```
-# Docker-related
-Dockerfile_flask_app
-
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.out
-dist/
-build/
-target/
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-*.pyo
-*.pyd
-
-# Compressed files
+zig-linux-x86_64-0.13.0/
+target/
+*.zst
+*.tar.gz
+*.tar.bz2
+*.tar.xz
 *.zip
+*.rar
+*.7z
 *.gz
-*.tar
 *.tgz
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
@@ -65,8 +31,21 @@ __pycache__/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+zig.tar

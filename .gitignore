@@ -2,11 +2,11 @@
 *.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
 *.zip
 *.gz
@@ -51,9 +51,7 @@ target/
 *.log
 *.tmp
 
-#System and environment files
-.DS_Store
-Thumbs.db
+#Environment files
 .env
 .env.local
 .env.*
@@ -62,3 +60,7 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+#System files
+.DS_Store
+Thumbs.db

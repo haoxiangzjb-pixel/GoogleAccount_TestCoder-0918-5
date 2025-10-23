@@ -1,4 +1,4 @@
-# Compiled and build artifacts
+#Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -8,10 +8,6 @@
 *.so
 *.a
 *.out
-*.log
-*.tmp
-*.swp
-*.swo
 *.zip
 *.gz
 *.tar
@@ -35,7 +31,7 @@
 *.tar.xz
 *.tar.zst
 
-# Dependencies
+#Dependencies
 node_modules/
 venv/
 .venv/
@@ -46,19 +42,23 @@ build/
 .pytest_cache/
 target/
 .gradle/
-julia-*/
-zig*/
 
-# Editors and IDEs
-.vscode/
-.idea/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.log
 
-# Environment files
+#Environment
 .env
 .env.local
 .env.*
 
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+#Editors
+.vscode/
+.idea/
+
+#System files
+.DS_Store
+Thumbs.db

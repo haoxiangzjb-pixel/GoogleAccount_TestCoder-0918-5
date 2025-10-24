@@ -1,3 +1,18 @@
-(view_408fde8648904ecd.py is a source file, not a build artifact or dependency, so no ignores needed)
+```
+# Compiled and build artifacts
+*.js
 
-(empty)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```

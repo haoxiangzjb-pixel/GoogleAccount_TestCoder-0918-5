@@ -1,1 +1,1 @@
-Nothing to output - the changes only include a README file which is a source/config file, and there are no build artifacts, dependencies, or temp files to ignore.
+Nothing should be ignored based on the provided file changes. The added file `variable_block.hcl` appears to be a source/config file that should be tracked in version control.

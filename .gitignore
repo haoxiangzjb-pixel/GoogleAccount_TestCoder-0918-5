@@ -1,9 +1,4 @@
 ```
-# Backup and temporary files
-*backup_*.sh
-*.bak
-*.tmp
-
-# Test files
-testfile.txt.bak
+# Configuration files
+*.toml
 ```

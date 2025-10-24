@@ -1,16 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Gradle
+.gradle/
+build/
+.libs/
 
 # Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
 target/
-Cargo.lock
 
 # Logs and temp files
 *.log
@@ -25,12 +26,14 @@ Cargo.lock
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
+# OS
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
@@ -54,20 +57,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
-# Rust specific
-**/target/
-Cargo.lock
-
-# Temp files
-*.tmp
-*.temp
-*.log
-
-# User data files
-user_data_*.txt
 ```

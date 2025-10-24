@@ -1,0 +1,1 @@
+import kotlin.random.Random; fun generateRandomFileName(): String { val chars = "abcdefghijklmnopqrstuvwxyz"; val sb = StringBuilder(); repeat(10) { sb.append(chars[Random.nextInt(chars.length)]) }; return "${sb}.kt" }; fun main() { println("随机文件名: ${generateRandomFileName()}" ) }

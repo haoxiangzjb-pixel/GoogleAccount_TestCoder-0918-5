@@ -1,15 +1,53 @@
-# Compiled and build artifacts
-*.pyc
+```
+# Docker-related
+Dockerfile_*
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Compiled files
+*.pyc
+*.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
-*.class
-*.jar
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -32,61 +70,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env/
-.env.local
-.env.*
-.julia/
-.julia-*
-.julia_packages/
-.julia_cache/
-.julia_log/
-.julia_tmp/
-target/
-.build/
-.zig/
-zig/
-zig-cache/
-zig-out/
-.build/
-.build-cache/
-.build-temp/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-.DS_Store
-Thumbs.db
-
-# Build and distribution directories
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
-.coverage.*
-.coverage.data
-.coverage.xml
-.coverage.json
-.coverage.lcov
-.coverage.out
-.coverage.report
-.coverage.stats
-.coverage.summary
-.coverage.html
-.coverage.xml
-.coverage.json
-.coverage.lcov
-.coverage.out
-.coverage.report
-.coverage.stats
-.coverage.summary
-.coverage.html
+```

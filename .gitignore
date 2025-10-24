@@ -1,3 +1,38 @@
-(random-profile-1760755290.ts and user-profile.component.ts are source code files, no build artifacts, dependencies, or temp files in the changes)
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
 
-(empty — output nothing)
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Xcode/Swift
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+project.xcworkspace/
+xcuserdata/
+```

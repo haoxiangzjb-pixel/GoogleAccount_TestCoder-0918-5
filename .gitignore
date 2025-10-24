@@ -1,20 +1,26 @@
 ```
 # Compiled and build artifacts
-*.rds
-*.RData
-*.rdb
-*.rds~
-*.Rhistory
-*.Rapp.history
-*.Rproj.user/
+*.mex*
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.exe
+*.out
+
 # Dependencies
-.Rproj.user/
-# Logs and temp files
+*.m~
+*.mat
+*.fig
 *.log
-*.tmp
-*.swp
-# Environment
-.Rprofile
-# R-specific cache
-.R.cache/
+
+# MATLAB specific
+*.prj
+*.slx
+*.mdl
+*.xvc
+*.p
+*.m~*
 ```

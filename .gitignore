@@ -1,41 +1,4 @@
 ```
-# Jenkins artifacts
-*.jpi
-*.hpi
-*.war
-.jenkins
-target/
-
-# Logs
-*.log
-*.out
-*.err
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System
-.DS_Store
-Thumbs.db
+# PowerShell/Windows specific
+*.ps1
 ```

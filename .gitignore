@@ -1,35 +1,11 @@
 ```
-# Dependencies
-.dart_tool/
-.build/
-dist/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
 
-# Editors
-.vscode/
-.idea/
+# XML backup/config files
+*.xml~
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python artifacts (if any Python files exist)
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-
-# Other common ignores
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 ```

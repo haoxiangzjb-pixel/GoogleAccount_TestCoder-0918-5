@@ -1,0 +1,27 @@
+Compile-time information:
+=========================
+Description: Testing the compile info macro
+Module: TestModule
+File: test_macro.exs
+Function: {:test_function, 0}
+Line: 3
+Timestamp: 2025-10-28T10:30:45.123456Z
+Node: :nonode@nohost
+Elixir Version: 1.15.0
+OTP Version: 26
+
+Compile-time information saved to: /workspace/macro_project/a1b2c3d4e5f6.ex
+
+Compile-time information:
+=========================
+Description: From within another macro
+Module: TestModule
+File: test_macro.exs
+Function: {:test_macro, 0}
+Line: 7
+Timestamp: 2025-10-28T10:30:45.789012Z
+Node: :nonode@nohost
+Elixir Version: 1.15.0
+OTP Version: 26
+
+Compile-time information saved to: /workspace/macro_project/f6e5d4c3b2a1.ex

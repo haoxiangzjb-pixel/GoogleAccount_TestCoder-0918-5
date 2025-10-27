@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list. The added file `backup_script.sh` is a source script file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
+```
+# Configuration files
+*.yml
+*.yaml
+```

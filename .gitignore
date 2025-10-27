@@ -1,37 +1,3 @@
-```
-# OCaml build artifacts
-*.cmi
-*.cmo
-*.cmx
-*.cma
-*.cmxa
-*.cmxs
-*.exe
-*.out
-*.o
-*.obj
+(date-format.pipe.ts is a source file, so no ignores needed)
 
-# OCaml dependency directories
-_dbuild/
-.opam/
-esy.lock/
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty — output nothing)

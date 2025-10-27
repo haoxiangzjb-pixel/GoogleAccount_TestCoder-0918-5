@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added file `sine_wave_plot_7439.m` appears to be a source code file (MATLAB/Octave file) and not a build artifact, dependency, or temporary file.
+```
+# Compiled and build artifacts
+*.ex
+```

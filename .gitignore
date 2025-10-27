@@ -1,6 +1,7 @@
 ```
-# Temporary files
-*.tmp
-*.temp
-tmp.*/
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+zig.tar.xz
+zig-new.tar.xz
+*.zig
 ```

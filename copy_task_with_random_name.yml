@@ -1,0 +1,13 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file and rename with random suffix
+      copy:
+        src: /path/to/source/file.txt
+        dest: "/tmp/file_{{ 100000 | random }}.txt"
+      register: copy_result
+
+    - name: Display the new file name
+      debug:
+        msg: "File copied to {{ copy_result.dest }}"

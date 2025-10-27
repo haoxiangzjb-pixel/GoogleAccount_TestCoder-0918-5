@@ -1,32 +1,46 @@
 ```
 # Compiled and build artifacts
-*.php~
+*.pyc
+__pycache__/
 
-# Backup files
-*.bak
-*.backup
+# Dependencies
+.venv/
+venv/
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Temp files
-*.tmp
-*~
-```
+# Editors
+.vscode/
+.idea/
 
-Wait, let me reconsider. The added files are just PHP source files (`Car.php`, `Car_6412.php`), which are source code files. There are no build artifacts, dependency directories, or temporary files in the change list that would warrant adding ignore rules.
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
 
-```
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.zip
+*.tar.gz
+*.whl
 
+# System files
+.DS_Store
+Thumbs.db
 ```

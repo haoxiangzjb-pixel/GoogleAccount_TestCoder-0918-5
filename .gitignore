@@ -1,6 +1,5 @@
 ```
-*.tmp
-*.swp
-*.log
-tmp.*.kt
+# Generated/compiled files
+*.js
+!fibonacci.js
 ```

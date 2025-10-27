@@ -1,11 +1,15 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
 
-#Lua specific
-*.lua~
-
-#General temp files
-tmp.*
+# Editors
+.vscode/
+.idea/
 ```

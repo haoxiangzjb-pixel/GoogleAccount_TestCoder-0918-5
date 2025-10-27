@@ -1,22 +1,4 @@
 ```
-# Docker-related
-*Dockerfile*
-
-# Temporary and build files
-*.tmp
-*.temp
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled and build artifacts
+*.cr
 ```

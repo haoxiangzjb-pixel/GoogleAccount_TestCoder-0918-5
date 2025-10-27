@@ -1,1 +1,4 @@
-.queue_manager_8937.cr
+```
+# Compiled and build artifacts
+*.cs
+```

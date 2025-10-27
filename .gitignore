@@ -1,1 +1,19 @@
-(empty)
+```
+# Compiled and build artifacts
+*.class
+*.jar
+libs/
+hs_err_pid*.log
+
+# Dependencies
+.gradle/
+build/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+```

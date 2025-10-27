@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file `find_email.pl` is a source code file (Perl script) that should be tracked in version control.
+```
+# R-specific build artifacts and temporary files
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rapp.history
+.Rprofile
+.Renviron
+*.rds
+*.rda
+*.rdb
+*.so
+*.dll
+*.o
+*.o.w64
+*.so.w64
+*.tar.gz
+*.zip
+
+# Dependencies and packages
+*.Renviron*
+.Rprofile
+.Rbuildignore
+.Rinstignore
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# User-specific files
+.Ruserdata/
+.Rhistory
+.RData
+```

@@ -1,1 +1,31 @@
-(todo-list-component-12345.jsx is a source code file, so nothing should be ignored)
+```
+# Zig build artifacts
+zig-out/
+*.zig-cache/
+zig-cache/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

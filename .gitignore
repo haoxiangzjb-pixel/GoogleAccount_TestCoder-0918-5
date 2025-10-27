@@ -1,33 +1,26 @@
 ```
 # Compiled and build artifacts
+*.rds
+*.RData
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
+.Rprofile
+.Rhistory
+.Rproj.user/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
-*.dylib
-*.test
-*.prof
-cover.out
+# R-specific
+.Rproj.user/
+.Rhistory
+.RData
 ```

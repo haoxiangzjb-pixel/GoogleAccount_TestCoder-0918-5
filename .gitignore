@@ -1,66 +1,31 @@
-#Compiled and build artifacts
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+```
+# Vue.js build artifacts
+*.vue.__vue_sfc_style__.*
 
-#Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-#Editors and IDEs
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*.log
 *.tmp
 
-#Environment files
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-#System files
-.DS_Store
-Thumbs.db
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-#Coverage and test output
-coverage/
-htmlcov/
-.coverage
+# Build directories
+dist/
+build/
+target/
+```

@@ -1,31 +1,30 @@
 ```
-# PowerShell cache and temp files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-*.pssc
-*.psrc
-*.clixml
+# Compiled and build artifacts
+*.html
+*.htm
 
-# PowerShell session and history
-*-history.txt
-*-session.xml
-
-# Windows PowerShell temp files
-~$*.ps1
+# Logs and temp files
 *.tmp
-*.temp
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# System files
-Thumbs.db
-.DS_Store
-*.swp
-*.swo
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 ```

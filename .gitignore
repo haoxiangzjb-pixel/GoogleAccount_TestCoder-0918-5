@@ -1,33 +1,27 @@
-```crystal
-# Compiled files
-*.so
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.lib
-*.dll
-*.exe
 *.out
 
-# Crystal specific
-.libs/
-.crystal/
-**/.crystal/
-lib/
-bin/
-
 # Dependencies
-lib/
-deps/
-shards.lock
-
-# Build artifacts
-build/
+.venv/
+venv/
+node_modules/
 dist/
+build/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -37,10 +31,8 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
@@ -49,17 +41,7 @@ coverage/
 htmlcov/
 .coverage
 
-# Cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-.pytest_cache/
-.mypy_cache/
-.tox/
-
-# Archives
+# Compressed files
 *.zip
 *.gz
 *.tar

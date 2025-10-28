@@ -1,44 +1,18 @@
 ```
-# Configuration files
-*.toml
+# Compiled and build artifacts
+*.pl~
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temporary files
-*.log
+# Logs and temp files
 *.tmp
 *.swp
+*.log
 
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-
-# Build artifacts
-dist/
-build/
-target/
-*.pyc
-*.class
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+.env.*
 ```

@@ -1,1 +1,5 @@
-Nothing should be ignored in this case, as the added file '7we52yln.py' is a source code file and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Swap files
+swap_data_*.txt
+swap_function
+```

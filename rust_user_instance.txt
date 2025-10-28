@@ -1,0 +1,4 @@
+User {
+    name: String::from("Алексей"),
+    age: 25,
+}

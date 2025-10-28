@@ -1,20 +1,42 @@
-# Hardware description files
-*.v
-*.sv
-*.vhd
-*.vhdl
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+pip-wheel-metadata/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+__pycache__/
+.Python
+*.so
+.PyCharmCache
+.pytest_cache/
+.mypy_cache/
+```

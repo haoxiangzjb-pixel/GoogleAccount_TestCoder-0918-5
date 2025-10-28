@@ -1,3 +1,5 @@
 ```
-*.cs
+# Configuration files
+*.yml
+*.yaml
 ```

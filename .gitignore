@@ -1,1 +1,57 @@
-Nothing should be ignored since only a source code file (.java) was added.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.elab
+*.log
+*.tmp
+
+# Dependencies and build directories
+build/
+dist/
+target/
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Simulation and synthesis tools
+*.pb
+*.bak
+*.backup
+*.orig
+*.rej
+*~
+\#*\#
+*.~
+*.log
+*.tmp
+
+# Generated files
+*.txt
+*.dat
+*.out
+*.raw
+*.bin
+*.hex
+*.mem
+*.hex
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.elab
+```

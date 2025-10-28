@@ -1,74 +1,27 @@
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.beam
+*.app
+ebin/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.class
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-.julia/
-.julia-*/
-.julia-*
-julia-*/
-zig*/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+deps/
+_build/
 
-# Editors and IDEs
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.log
-*.tmp
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.*
-
-# Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
-.coverage.*
-.coverage*
-
-# System files
-.DS_Store
-Thumbs.db
+*.env.*
+```

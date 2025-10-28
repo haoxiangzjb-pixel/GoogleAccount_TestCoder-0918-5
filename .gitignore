@@ -1,1 +1,51 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+```swift
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.d
+*.o
+*.a
+*.dylib
+*.so
+*.bundle
+
+# Build directories
+.build/
+DerivedData/
+build/
+dist/
+release/
+debug/
+
+# Dependencies
+Packages/
+.swift-version
+.swift-cache/
+.cocoapods/
+Pods/
+Carthage/
+spm/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```

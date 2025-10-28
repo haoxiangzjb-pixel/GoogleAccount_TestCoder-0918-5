@@ -1,40 +1,20 @@
-```yml
-# YAML files that might be temporary or generated
-*.yml
-*.yaml
-
-# Ansible specific ignores (if this is an Ansible project)
-*.retry
+```
+# Logs and temporary files
 *.log
-.vault_pass*
-inventory/hosts
-group_vars/
-host_vars/
-
-# Common ignores
 *.tmp
 *.swp
-*.swo
-*.log
+
+# Perl-specific
+*.pl~
+*.plx~
+*~
+
+# System files
 .DS_Store
 Thumbs.db
 
-# Environment and configuration
+# Environment files
 .env
 .env.local
-.env.*
-config/
-secrets/
-credentials
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# Editor files
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+*.env.*
 ```

@@ -1,43 +1,25 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Build directories
-build/
-dist/
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
+# Generated files
+gen-py/
 *.pyc
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
+__pycache__/
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Logs
+*.log
 
-# System
-.DS_Store
-Thumbs.db
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Dependencies
+venv/
+.venv/
 ```

@@ -1,1 +1,7 @@
-Nothing should be ignored based on the provided file changes. The added file 'KSrEOzpZxZ.f90' is a source code file (Fortran source file) and should not be ignored according to the rules.
+```
+# GraphQL files
+*.graphql
+
+# Temporary/integration test files
+*_12345.graphql
+```

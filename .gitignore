@@ -1,22 +1,37 @@
 ```
-#Compiled and build artifacts
-find_max
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
-#Logs and temp files
+
+# Dependencies
+lib/
+libs/
+target/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-#Editors
+
+# Editors
 .vscode/
 .idea/
-#Environment
+
+# Environment
 .env
 .env.local
-.env.
+*.env.*
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Package managers
+node_modules/
+__pycache__/
+*.egg-info/
 ```

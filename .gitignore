@@ -1,1 +1,8 @@
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.ali
+# Executables
+parallel_messages_task
+random_parallel_task
+```

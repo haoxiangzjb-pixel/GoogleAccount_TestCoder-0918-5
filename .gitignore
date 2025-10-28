@@ -1,5 +1,3 @@
 ```
-# Generated/compiled files
-*.js
-!fibonacci.js
+*.tmp
 ```

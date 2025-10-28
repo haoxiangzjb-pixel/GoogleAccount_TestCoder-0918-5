@@ -1,4 +1,26 @@
 ```
-# Build system
-Makefile.random
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.p6l
+*.nqp
+
+# Dependencies
+lib/
+blib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

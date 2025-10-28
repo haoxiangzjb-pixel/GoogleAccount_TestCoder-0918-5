@@ -1,52 +1,52 @@
 ```
-# Serverless framework
-.serverless/
-.sls/
-.sls-local/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Build outputs
+# Build directories
 dist/
 build/
-*.egg-info/
-.eggs/
+target/
+.gradle/
 
-# Testing
-.pytest_cache/
+# Python specific
 .mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip

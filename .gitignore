@@ -1,17 +1,1 @@
-```
-# Build artifacts
-*.o
-*.obj
-*.out
-
-# Temp files
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes. The added file 'WpcoOq8DoO.md' is a markdown source file that should be tracked in version control.

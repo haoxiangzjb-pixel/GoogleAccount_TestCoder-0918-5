@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing to output - the added file 'hello_nim.nim' is a source code file and should not be ignored.

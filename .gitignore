@@ -1,1 +1,6 @@
-Nothing needs to be added to .gitignore for this change list. The added file `find_email.pl` is a Perl source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# GraphQL schema files are source code - don't ignore them
+# The added .graphql files appear to be source/schema files, not build artifacts
+# No build artifacts, dependencies, or temp files detected in changes
+# Current .gitignore is empty and no ignores are needed
+```

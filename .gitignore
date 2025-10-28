@@ -1,4 +1,5 @@
-```
-# Configuration files
-*.hcl
+(postgres_connection_abc123.py is a source file, so no .gitignore rules needed)
+
+```python
+
 ```

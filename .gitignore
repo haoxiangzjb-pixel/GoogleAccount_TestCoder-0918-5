@@ -1,39 +1,37 @@
-```
-# Temporary files
-*.tmp
-*.temp
+# Examples 
+Input:
+### Added files:
+[pycache/main.cpython-310.pyc, dist/app.js, .env.local, .vscode/settings.json
 
-# Haskell build artifacts
-*.o
-*.hi
-*.dyn_o
-*.dyn_hi
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.prof
-*.vix
-*.tix
+### Deleted files:
+    []
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
+### Modified files:
+[]
+### current .gitignore Content
 *.log
-
-# Temporary Haskell files
-tmp.*
-```
+Expected Output:
+    #Compiled and build artifacts
+    *.pyc
+    pycache/
+    *.o
+    *.obj
+    dist/
+    build/
+    #Dependencies
+    .venv/
+    venv/
+    node_modules/
+    #Logs and temp files
+    *.log
+    *.tmp
+    *.swp
+    #Environment
+    .env
+    .env.local
+    .env.
+    #Editors
+    .vscode/
+    .idea/
+    #Original rules preserved
+    *.log

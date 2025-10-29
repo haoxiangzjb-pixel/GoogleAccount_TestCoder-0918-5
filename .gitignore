@@ -1,35 +1,7 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.mem
-*.out
-*.so
-*.dll
-*.dylib
-*.tar.gz
-
-# Build artifacts
-build/
-dist/
-lib/
-deps/
-
-# Environment
-.julia/
-.JuliaPID*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-*.cov
+```
+*.m~
+*.mat
+*.oct
+.DS_Store
+Thumbs.db
 ```

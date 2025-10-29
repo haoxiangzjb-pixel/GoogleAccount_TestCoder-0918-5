@@ -1,4 +1,4 @@
 ```
-# Configuration files
-*.toml
+# XML files
+*.xml
 ```

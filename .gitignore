@@ -1,6 +1,33 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# The added .graphql files appear to be source/schema files, not build artifacts
-# No build artifacts, dependencies, or temp files detected in changes
-# Current .gitignore is empty and no ignores are needed
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```

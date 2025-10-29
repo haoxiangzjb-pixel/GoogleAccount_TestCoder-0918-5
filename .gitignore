@@ -1,68 +1,110 @@
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+```csharp
+# Unity/Mono generated files
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.unityproj.user
+
+# Build results
+Build/
+build/
+[Bb]in/
+[Oo]bj/
+
+# Unity specific
+Library/
+Temp/
+Logs/
+MemoryCaptures/
+*.unityproj
+*.unitypackage
+*.unity.meta
+*.asset
+*.prefab
+*.mat
+*.anim
+*.controller
+*.meta
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# Rider
+.idea/
+
+# Compiled source
 *.o
 *.obj
 *.exe
 *.dll
 *.so
-*.a
-*.out
-*.class
-*.jar
-dist/
-build/
-target/
+*.dylib
+
+# Logs
 *.log
-*.tmp
-*.swp
-*.swo
-*.log
-*.env.*
+
+# Environment
 .env
 .env.local
-.env
-# Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-julia-*/
-zig*/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-# Editors and IDEs
-.vscode/
-.idea/
-# System and environment files
+.env.*
+
+# OS generated files
 .DS_Store
 Thumbs.db
-# Coverage and test reports
-coverage/
-htmlcov/
-.coverage
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+ehthumbs.db
+Icon?
+```
+
+Wait, I need to reconsider this. The file added is a C# file with a Unity-style name pattern, but the rules I added might be too broad for a general case. Let me reconsider based on just the information provided:
+
+```csharp
+# Unity/Mono generated files
+*.pidb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.unityproj.user
+
+# Build results
+Build/
+build/
+[Bb]in/
+[Oo]bj/
+
+# Unity specific
+Library/
+Temp/
+Logs/
+MemoryCaptures/
+
+# Visual Studio/Rider
+.vs/
+.idea/
+
+# Compiled source
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

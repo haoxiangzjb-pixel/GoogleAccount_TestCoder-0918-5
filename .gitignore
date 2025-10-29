@@ -1,33 +1,21 @@
-```julia
-# Julia-specific ignores
-*.jl.c
-*.jl.so
-*.jl.dylib
-*.jl.dll
-*.ji
-*.mem
+```yaml
+# Configuration and YAML files
+*.yml
+*.yaml
 
-# Build artifacts
-build/
-dist/
-lib/
-deps/
-
-# Environment
-.julia/
-.Julia_env/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
+# Ansible related
+*.retry
 *.log
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
+.#*
+
+# Environment files
+.env
+.env.local
+.env.*
 ```

@@ -1,33 +1,4 @@
 ```
-# Elixir/Mix specific
-ebin/
-deps/
-_build/
-*.ez
-*.beam
-*.plt
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-log/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-cover/
-.coverage
+# GraphQL schema files
+*.graphql
 ```

@@ -1,20 +1,35 @@
-```
+```php
+# PHP specific
+*.php~
+*.php.bak
+*.php.swp
+
 # Compiled and build artifacts
-*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-build/
-dist/
 
 # Dependencies
-.gradle/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
 target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -25,34 +40,7 @@ target/
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.so
-*.egg
-*.egg-info/
-.eggs/
-
-# Java specific
-*.jar
-*.war
-*.ear
-!*.gradle
-
-# Backup files
-*~
-*.bak
-*.swp
-*.swo
-
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 ```

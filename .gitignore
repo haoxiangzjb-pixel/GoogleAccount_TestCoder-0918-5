@@ -1,9 +1,53 @@
 ```
-# Image outputs
-*.jpg
-*.jpeg
-*.png
-*.bmp
-*.gif
-*.webm
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.pyc
+__pycache__/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala specific
+*.jar
+*.war
+*.ear
+lib_managed/
+project_target/
+target/
+
+# Other common ignores
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.tar
+*.zip
+*.gz
+*.bz2
 ```

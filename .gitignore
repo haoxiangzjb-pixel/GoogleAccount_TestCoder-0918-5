@@ -1,11 +1,12 @@
 ```
-# Swap result files
-swap_result_*.txt
+# Script files that might be temporary
+*.sh
 
-# Temporary files
-*.tmp
-*.temp
+# Backup files
+*backup*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 ```

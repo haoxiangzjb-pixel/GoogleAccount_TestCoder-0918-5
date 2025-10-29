@@ -1,4 +1,4 @@
 ```
-# Build system
-Makefile.random
+# Configuration and data files
+*.json
 ```

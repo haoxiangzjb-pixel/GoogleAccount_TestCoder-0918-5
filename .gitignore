@@ -1,34 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+(sorted_array_45849aa0.cpp matches the pattern of a compiled/binary file with the hash-like suffix, so it should be ignored)
 
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Rust-specific
-**/target/
-Cargo.lock
-*.rs.bk
-*.rs~
-```
+*aa0.cpp

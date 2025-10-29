@@ -4,12 +4,12 @@
 __pycache__/
 *.o
 *.obj
+*.out
 *.class
 *.dll
 *.so
 *.a
 *.exe
-*.out
 
 # Dependencies
 node_modules/
@@ -17,7 +17,16 @@ venv/
 .venv/
 .env
 .env.local
-*.env.*
+.env.*
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 
 # Logs and temp files
 *.log
@@ -28,22 +37,10 @@ venv/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Build directories
-dist/
-build/
-target/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
 
 # Compressed files
 *.zip
@@ -68,8 +65,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Gradle
-.gradle/
-
 ```

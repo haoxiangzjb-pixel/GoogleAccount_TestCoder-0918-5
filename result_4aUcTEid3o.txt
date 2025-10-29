@@ -1,0 +1,2 @@
+Maximum number in the array: 12
+Array: 3, 7, 2, 9, 1, 8, 5, 12, 4

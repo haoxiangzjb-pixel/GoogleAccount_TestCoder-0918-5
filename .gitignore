@@ -1,55 +1,69 @@
 ```
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
+# Compiled and build artifacts
+*.pl~
 
-# Virtual environments
-venv/
-.venv/
-ENV/
-
-# Environment variables
-.env
-.env.local
-.env.*
-
-# Docker
-Dockerfile.flask_app
-!Dockerfile.flask_app
-
-# Logs
+# Logs and temp files
+*.tmp
 *.log
 
-# Coverage
-.coverage
-htmlcov/
-.coverage.*
-.coverage.xml
-.pytest_cache/
-.mypy_cache/
-
-# IDE
+# Editors
 .vscode/
 .idea/
 *.swp
-*.swo
-*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+coverage.xml
+*.lcov
+
+# System files
+.DS_Store
+Thumbs.db
 ```

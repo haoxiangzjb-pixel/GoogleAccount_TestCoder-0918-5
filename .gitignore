@@ -1,8 +1,12 @@
 ```
-# Backup files
-*.bak
-*.tmp
+# Compiled and build artifacts
+*.html
 
-# Temporary files
-tmp.*
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```

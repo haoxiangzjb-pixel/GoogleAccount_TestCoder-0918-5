@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file `db_connect_078aec2d67d6.php` appears to be a PHP source code file, which should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+*.tex
+```

@@ -1,18 +1,36 @@
-# Generated files and artifacts
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webm
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```
+# TypeScript/JavaScript build artifacts
+*.js.map
+*.tsbuildinfo
+dist/
+build/
+*.min.js
+*.bundle.js
+
+# Dependencies
+node_modules/
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```

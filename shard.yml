@@ -1,0 +1,10 @@
+name: random_example
+version: 0.1.0
+
+dependencies:
+  json:
+    github: crystal-lang/json
+
+targets:
+  random_app:
+    main: src/random_app.cr

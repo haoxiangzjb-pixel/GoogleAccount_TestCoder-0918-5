@@ -1,5 +1,31 @@
-(crystal_queue_manager_5432.cr is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-```gitignore
+# Dependencies
+lib/
+deps/
+.sass-cache/
+*.gem
+.bundle/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Crystal specific
+.crystal/
+coverage/
 ```

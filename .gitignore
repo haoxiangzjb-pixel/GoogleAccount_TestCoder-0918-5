@@ -1,67 +1,54 @@
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.csproj.user
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
 *.obj
 *.exe
 *.dll
-*.so
-*.a
-*.out
-dist/
-build/
-target/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-julia-*/
-zig*/
-.gradle/
-
-# Editors and IDEs
-.vscode/
-.idea/
-*.swp
-*.swo
+*.nupkg
 *.log
 *.tmp
+*.cache
+*.pidb
+*.sln.cache
+*.userosscache
+*.suo
+*.userprefs
 
-# Environment files
-.env
-.env.local
-.env.*
+# Dependencies
+packages/
+node_modules/
+lib/
+vendor/
 
-# System files
+# Environment specific
+.vs/
+.vscode/
+.idea/
+*.userprefs
+*.userosscache
+
+# Build results
+Debug/
+Release/
+bin/
+obj/
+out/
+dist/
+build/
+
+# Configuration files
+appsettings*.json
+*.config
+*.ini
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+ehthumbs.db
+Icon?
+```

@@ -1,4 +1,5 @@
 ```
-# Compiled and build artifacts
-*.r
+# Temporary/query files
+"query_users_orders_$(date*
+query_users_orders_*.sql
 ```

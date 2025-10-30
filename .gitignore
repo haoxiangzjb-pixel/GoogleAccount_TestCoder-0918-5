@@ -1,12 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-
-# Temporary files
+# Temp files
 *.tmp
-*.temp
+*.swp
+*.swo
 
 # Logs
 *.log
@@ -19,29 +15,8 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.cargo/
-zig*/
-julia-*/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# OS
+# System files
 .DS_Store
 Thumbs.db
 

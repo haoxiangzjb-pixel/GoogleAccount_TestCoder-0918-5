@@ -70,3 +70,9 @@ export class DataService {
     this.baseUrl = url;
   }
 }
+
+interface User {
+  id: number;
+  name: string;
+  email: string;
+}

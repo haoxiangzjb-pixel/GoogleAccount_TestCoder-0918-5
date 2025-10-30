@@ -1,0 +1,32 @@
+[
+  {
+    "id": "8f735798-ac47-4118-8e7b-ec080b38980e",
+    "name": "Laptop",
+    "price": 1200,
+    "description": "High performance laptop"
+  },
+  {
+    "id": "716a0d72-335e-452a-ae50-930a2245973c",
+    "name": "Mouse",
+    "price": 25,
+    "description": "Wireless mouse"
+  },
+  {
+    "id": "76d1ea5f-277c-48f6-80a1-617c7b8a6a76",
+    "name": "Keyboard",
+    "price": 75,
+    "description": "Mechanical keyboard"
+  },
+  {
+    "id": "f813ffa2-8140-4a79-b82c-056c1e9fc68a",
+    "name": "Monitor",
+    "price": 300,
+    "description": "4K Ultra HD monitor"
+  },
+  {
+    "id": "c6ddbb7b-f494-4da2-8608-9c35b507dca1",
+    "name": "Headphones",
+    "price": 150,
+    "description": "Noise cancelling headphones"
+  }
+]

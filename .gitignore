@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the only change is adding a Scala source file (.scala) without any build artifacts, dependencies, or temporary files.
+```
+# Configuration files
+*.ini
+```

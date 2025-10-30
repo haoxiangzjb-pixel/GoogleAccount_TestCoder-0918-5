@@ -1,29 +1,22 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+# Excel files
+*.xlsx
 
-# Dependencies
-*.m
-*.mat
-*.fig
+# Python compiled files
+*.pyc
+__pycache__/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
+# Editor/IDE files
 .vscode/
-.idea/
+*.swp
+*.swo
+*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```

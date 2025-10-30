@@ -1,33 +1,55 @@
 ```
-# Dependencies
-node_modules/
+# VBA specific ignores
+*.obj
+*.tlb
+*.frx
+*.vbw
+*.vba~
+*.bas~
 
-# Logs
+# General ignores
+*.tmp
 *.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
 
 # Environment
 .env
 .env.local
 .env.*
 
-# IDE
+# Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
+*.swo
 
 # Build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.out
 dist/
 build/
 target/
 
-# Python
+# Dependencies
+node_modules/
+venv/
+.venv/
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+.mypy_cache/
+.pytest_cache/
+.gradle/
+julia-*/
+zig*/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
@@ -52,16 +74,4 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Package lock
-package-lock.json
-.yarn/
-pnp.*
-
-# Test files
-*.test.js
-*.spec.js
-*.test.jsx
-*.spec.jsx
-
 ```

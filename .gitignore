@@ -1,1 +1,1 @@
-(empty)
+Nothing needs to be added to .gitignore as the changes only include JavaScript source files (.js) which are source code files and should not be ignored.

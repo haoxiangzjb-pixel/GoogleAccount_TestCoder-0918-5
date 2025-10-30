@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Configuration and manifests - no build artifacts or dependencies detected
+# Preserving any existing relevant rules if present
 ```

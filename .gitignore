@@ -2,12 +2,11 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
 *.out
 
 # Dependencies
-build/
+.julia/
+.zig-cache/
 
 # Logs and temp files
 *.log
@@ -21,5 +20,15 @@ build/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

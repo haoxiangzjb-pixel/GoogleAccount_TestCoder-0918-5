@@ -1,3 +1,1 @@
-```
-*.txt
-```
+Nothing needs to be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file that should be tracked in version control.

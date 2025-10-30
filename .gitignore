@@ -1,4 +1,4 @@
 ```
-*.tmp
-temp_filename.txt
+*.sql
+tmp.*
 ```

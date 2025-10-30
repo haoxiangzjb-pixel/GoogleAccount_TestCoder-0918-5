@@ -1,11 +1,28 @@
-```
-# Swap result files
-swap_result_*.txt
+```powershell
+# PowerShell and shell script artifacts
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+*.sh~
 
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```

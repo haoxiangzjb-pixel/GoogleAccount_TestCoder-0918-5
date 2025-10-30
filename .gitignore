@@ -1,4 +1,40 @@
 ```
-# GraphQL schema files should not be ignored as they are source files
-# Both schema.graphql and uvf8e2CCJ3dw.graphql appear to be source files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Other common ignores
+*.bak
+*.backup
+*~
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
 ```

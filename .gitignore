@@ -1,13 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.tmp
-*~
-.DS_Store
-```
+Nothing should be ignored based on the provided file changes. The added file `profile_api_service.proto` is a source code file that should be tracked in version control.

@@ -1,25 +1,26 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-.terraform.lock.hcl
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.class
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
 dist/
 build/
 target/
-
-# Dependencies
-.venv/
-venv/
-node_modules/
-.pip/
+.gradle/
 .mypy_cache/
 .pytest_cache/
 .coverage
@@ -43,7 +44,7 @@ htmlcov/
 *.swp
 *.swo
 
-# System files
+# System
 .DS_Store
 Thumbs.db
 

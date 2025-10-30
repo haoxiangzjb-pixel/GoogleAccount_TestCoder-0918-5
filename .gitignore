@@ -1,5 +1,7 @@
 ```
-# Temporary files
-*.mk
-tmp.*
+# Terraform files
+*.tf
+*.tfstate
+*.tfvars
+.terraform/
 ```

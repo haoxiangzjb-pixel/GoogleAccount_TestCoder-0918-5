@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `focus-input-directive.vue` is a source code file that should be tracked in version control.
+Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.

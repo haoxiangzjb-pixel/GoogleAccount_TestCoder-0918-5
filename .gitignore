@@ -1,8 +1,9 @@
 ```
-# Backup files
-*.bak
-*.tmp
+# Configuration files
+*.ini
 
-# Temporary files
-tmp.*
+# Environment files
+.env
+.env.local
+*.env.*
 ```

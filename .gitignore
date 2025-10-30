@@ -1,26 +1,22 @@
 ```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-.terraform.lock.hcl
+# Compiled and build artifacts
+*.jsx.bak
+*.jsx~
 
-# Temporary and backup files
-*.tmp
-*.backup
-*.bak
-*~
-.swp
-.swo
+# Dependencies
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```

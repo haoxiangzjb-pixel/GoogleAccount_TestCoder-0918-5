@@ -1,31 +1,11 @@
 ```
-# PowerShell cache and temp files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-*.pssc
-*.psrc
-*.clixml
+# Generated/compiled files
+*.js
 
-# PowerShell session and history
-*-history.txt
-*-session.xml
-
-# Windows PowerShell temp files
-~$*.ps1
+# Temp files
 *.tmp
-*.temp
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# System files
-Thumbs.db
-.DS_Store
 *.swp
-*.swo
+
+# Logs
+*.log
 ```

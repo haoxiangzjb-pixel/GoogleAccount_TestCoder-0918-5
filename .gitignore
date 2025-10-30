@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`backup_script.sh` and `test_file.txt`) are regular source/config files that should be tracked in version control.
+```
+# Generated from file changes
+feb3d30c30236e06.thrift
+```

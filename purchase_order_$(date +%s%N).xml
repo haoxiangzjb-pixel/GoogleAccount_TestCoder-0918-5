@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<purchaseOrder>
+    <orderNumber>PO-2023-001</orderNumber>
+    <date>2023-10-05</date>
+    <vendor>
+        <name>Proveedor Ejemplo S.A.</name>
+        <address>Calle Falsa 123, Ciudad, País</address>
+    </vendor>
+    <items>
+        <item>
+            <productID>PROD-001</productID>
+            <description>Producto de Ejemplo</description>
+            <quantity>10</quantity>
+            <unitPrice>25.50</unitPrice>
+        </item>
+    </items>
+    <totalAmount>255.00</totalAmount>
+</purchaseOrder>

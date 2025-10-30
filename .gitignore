@@ -1,1 +1,4 @@
-Nothing to output - the change list contains only a single Lua source file (.lua) which should not be ignored.
+```
+# Compiled and build artifacts
+*.fsx
+```

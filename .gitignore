@@ -1,40 +1,4 @@
 ```
 # Compiled and build artifacts
-*.v
-*.vcd
-*.sv
-*.svi
-*.svo
-*.svh
-
-# Dependencies
-*.lib/
-*.a/
-*.so/
-*.dll/
-*.dylib/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Simulation and synthesis tools
-simv
-simv.daidir/
-csrc/
-*.daidir/
-*.vpd
-*.tvp
-*.hex
-*.mif
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.fs
 ```

@@ -1,12 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Temp files
-*.tmp
-*.swp
-
-# Backup files
-*~
-.#*
-```
+(empty)

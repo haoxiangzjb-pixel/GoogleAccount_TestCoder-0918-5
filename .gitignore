@@ -1,8 +1,1 @@
-```
-# Backup files
-*.bak
-*.tmp
-
-# Temporary files
-tmp.*
-```
+Nothing should be ignored since the added files are all Lua source files (.lua) which are source code files and not build artifacts, dependencies, or temporary files.

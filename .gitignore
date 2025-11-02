@@ -1,5 +1,6 @@
 ```
-# Swap files
-swap_data_*.txt
-swap_function
+# Compiled and build artifacts
+*.o
+*.obj
+*.asm
 ```

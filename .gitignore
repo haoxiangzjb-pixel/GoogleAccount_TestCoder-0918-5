@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.ml
+# Dart tooling
+.dart_tool/
+# Package management
+pubspec.lock
+# Temporary dart files
+*.dart
 ```

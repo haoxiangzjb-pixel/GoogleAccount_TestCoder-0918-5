@@ -1,26 +1,44 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.dll
-*.so
-*.a
-*.lib
-*.exe
-*.out
 
 # Dependencies
-*.m~
-*.mat
-*.fig
-*.log
+.venv/
+venv/
+node_modules/
 
-# MATLAB specific
-*.prj
-*.slx
-*.mdl
-*.xvc
-*.p
-*.m~*
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+dist/
+build/
+target/
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# System files
+.DS_Store
+Thumbs.db
 ```

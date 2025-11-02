@@ -1,9 +1,1 @@
-```
-# Protobuf generated files
-*.pb.go
-*.pb.java
-*.pb.py
-*.pb.cc
-*.pb.h
-gen/
-```
+Nothing should be ignored based on the provided file changes. The added file 'MoveForward.cs' is a source code file and should not be ignored.

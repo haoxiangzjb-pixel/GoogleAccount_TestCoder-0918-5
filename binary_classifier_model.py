@@ -1,0 +1,47 @@
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+import random
+import string
+
+class BinaryClassifier(nn.Module):
+    """
+    A simple neural network for binary classification
+    """
+    def __init__(self, input_size, hidden_size=64):
+        super(BinaryClassifier, self).__init__()
+        # Define the layers
+        self.fc1 = nn.Linear(input_size, hidden_size)
+        self.fc2 = nn.Linear(hidden_size, hidden_size // 2)
+        self.fc3 = nn.Linear(hidden_size // 2, 1)  # Output layer for binary classification
+        self.dropout = nn.Dropout(0.2)
+        
+    def forward(self, x):
+        # Forward pass through the network
+        x = F.relu(self.fc1(x))
+        x = self.dropout(x)
+        x = F.relu(self.fc2(x))
+        x = self.dropout(x)
+        x = torch.sigmoid(self.fc3(x))  # Sigmoid for binary classification
+        return x
+
+def create_model(input_size, hidden_size=64):
+    """
+    Factory function to create a binary classifier model
+    """
+    return BinaryClassifier(input_size, hidden_size)
+
+# Example usage:
+if __name__ == "__main__":
+    # Create a model with input size of 10 features
+    model = BinaryClassifier(input_size=10, hidden_size=64)
+    
+    # Example forward pass with random data
+    sample_input = torch.randn(5, 10)  # 5 samples, 10 features each
+    output = model(sample_input)
+    print(f"Model output shape: {output.shape}")
+    print(f"Sample output: {output.flatten()}")
+    
+    # Save the model
+    torch.save(model.state_dict(), "binary_classifier.pth")
+    print("Model saved as binary_classifier.pth")

@@ -1,7 +1,14 @@
-The provided file change list appears to be incomplete or malformed. The added file '"database_config_$(openssl' seems to be a truncated or incorrectly formatted path that doesn't clearly indicate a file type or pattern that should be ignored.
+```gitignore
+# PowerShell script backups and temporary files
+*.tmp
+*.bak
+*.swp
 
-Based on the visible content, there are no clear build artifacts, dependency directories, temporary files, or other standard ignore patterns present that would warrant adding rules to .gitignore. The single added file appears to be either a configuration file or a malformed path that doesn't match common ignore patterns.
+# Logs
+*.log
 
-Therefore, no .gitignore content is needed.
-
-(empty)
+# Environment files
+.env
+.env.local
+*.env.*
+```

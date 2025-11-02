@@ -1,36 +1,32 @@
 ```
-# VBA files are source code, but macro files may contain sensitive data
-# Excel backup files
-*.tmp
-*~$*.xlsx
-*~$*.xls
-*~$*.xlsm
+# Compiled and build artifacts
+*.rs.bk
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# General temp files
-*.tmp
-*.temp
-*.bak
+# Dependencies
+target/
+.cargo/
+Cargo.lock
 
-# Log files
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
+# Environment
+.env
+.env.local
+*.env.*
 ```

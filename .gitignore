@@ -1,7 +1,27 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
+*.out
 
-# Backup files
-Makefile_*
+# Dependencies
+*.a
+*.so
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+build/
+dist/
 ```

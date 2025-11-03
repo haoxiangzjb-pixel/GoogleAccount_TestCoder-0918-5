@@ -1,1 +1,8 @@
-Nothing to ignore - the added file `hello_nim_vbn34.nim` is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Temp files
+*.tmp
+temp_*.txt
+
+# JSON files that might be temporary
+mpr3sznf5p.json
+```

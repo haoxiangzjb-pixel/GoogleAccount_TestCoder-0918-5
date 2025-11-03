@@ -1,4 +1,66 @@
 ```
+# Environment and config files
+.env
+.env.local
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+python-eggs/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+ENV/
+.ENV
+.envs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Build and distribution
+build/
+dist/
+*.egg
+*.egg-info/
+*.so
+*.whl
+coverage/
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+```
+
+Wait, let me reconsider this. The only added file is `90d9205a6ecbbf33.json`, which appears to be a data/config file, not a build artifact or temporary file. Since this is just a JSON file and there are no build artifacts, dependencies, or temp files in the changes, this should not be ignored.
+
+```
+
 ```

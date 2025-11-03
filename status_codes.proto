@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功
+  SUCCESS = 0;
+  
+  // 通用错误
+  UNKNOWN_ERROR = 1;
+  INVALID_ARGUMENT = 2;
+  RESOURCE_NOT_FOUND = 3;
+  PERMISSION_DENIED = 4;
+  ALREADY_EXISTS = 5;
+  UNAUTHENTICATED = 6;
+  
+  // 系统错误
+  INTERNAL_ERROR = 100;
+  NOT_IMPLEMENTED = 101;
+  UNAVAILABLE = 102;
+  
+  // 请求/响应相关错误
+  REQUEST_TIMEOUT = 200;
+  TOO_MANY_REQUESTS = 201;
+  PAYLOAD_TOO_LARGE = 202;
+  
+  // 数据相关错误
+  VALIDATION_FAILED = 300;
+  DATABASE_ERROR = 301;
+  NETWORK_ERROR = 302;
+}

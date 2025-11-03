@@ -1,14 +1,4 @@
-```yml
-# YAML files that might be temporary or generated
-*.yml
-*.yaml
-
-# If these are Ansible playbooks, preserve them as source files
-# The files appear to be legitimate configuration files, so don't ignore them
-# f3cX5VK7T2oQ.yml
-# restart_service_playbook.yml
 ```
-
-Wait, I need to reconsider. The files listed (`f3cX5VK7T2oQ.yml` and `restart_service_playbook.yml`) appear to be legitimate configuration files (possibly Ansible playbooks), not build artifacts or temporary files. Since they are source/config files and not build artifacts, dependencies, or temp files, no .gitignore rules are needed.
-
-(empty - output nothing)
+*.tmp
+temp_filename.txt
+```

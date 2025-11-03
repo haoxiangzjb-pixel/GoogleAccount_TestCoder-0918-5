@@ -1,17 +1,3 @@
-```
-# Compiled and build artifacts
-*.pl~
+(flask_app_12345.py is a source file, so no .gitignore rules needed)
 
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing to output.

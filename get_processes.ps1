@@ -1,0 +1,1 @@
+Get-Process | Out-File -FilePath "processes_$((Get-Random -Maximum 99999)).txt"

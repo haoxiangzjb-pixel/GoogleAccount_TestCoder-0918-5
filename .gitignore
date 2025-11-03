@@ -1,4 +1,4 @@
 ```
-# GraphQL schema files
-*.graphql
+# Protocol buffer files
+*.proto
 ```

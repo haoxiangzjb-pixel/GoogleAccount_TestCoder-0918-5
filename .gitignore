@@ -1,35 +1,44 @@
-.ninja_deps
-.ninja_log
-*.ninja
-*.pyc
-__pycache__/
+```
+# Compiled and build artifacts
+*.plc
 *.o
 *.obj
-*.so
-*.dll
-*.exe
-*.a
 *.out
-dist/
-build/
+
+# Dependencies
+julia-*/
+zig*/
 target/
-.node-gyp/
-.venv/
-venv/
-env/
-lib/
-lib64/
+.gradle/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-.DS_Store
-Thumbs.db
+
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editors
 .vscode/
 .idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -52,3 +61,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```

@@ -1,4 +1,3 @@
 ```
-# PowerShell session files
-*.ps1
+*.tmp
 ```

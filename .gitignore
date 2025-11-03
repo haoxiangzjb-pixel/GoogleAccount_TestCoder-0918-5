@@ -1,18 +1,1 @@
-# Generated files and artifacts
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webm
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Environment
-.env
-.env.local
-.env.*
+Nothing to output - the change list contains only a single source code file (.f90) which should not be ignored.

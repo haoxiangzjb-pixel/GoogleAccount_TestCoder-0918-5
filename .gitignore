@@ -1,16 +1,16 @@
-```
-# PHP compiled files
-*.php~
+```bash
+# PowerShell script backups/temps (if any temp files exist)
+*.tmp
+*.bak
+*.swp
 
-# Environment files
+# Logs
+*.log
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
 
 # Editors
 .vscode/

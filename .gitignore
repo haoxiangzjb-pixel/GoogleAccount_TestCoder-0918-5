@@ -1,6 +1,13 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
 # Dependencies
-node_modules/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -15,9 +22,13 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Build artifacts
-dist/
-build/
-*.js.map
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
 ```

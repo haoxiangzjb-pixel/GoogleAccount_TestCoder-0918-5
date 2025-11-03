@@ -1,3 +1,23 @@
-The added file `"nodejs-deployment-$(openssl` appears to be a malformed or incomplete filename that doesn't match any standard patterns requiring gitignore rules. Since there are no clear build artifacts, dependency directories, or other ignorable files in the changes, and the current .gitignore is empty, no additions are needed.
+```
+# Dependencies
+node_modules/
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/
+*.js.map
+```

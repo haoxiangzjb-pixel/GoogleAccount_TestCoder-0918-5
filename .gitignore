@@ -1,1 +1,26 @@
-Nothing should be ignored based on the provided file changes, as they are all Python source files (.py) which are legitimate project files.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.out
+
+# Dependencies
+*.mod/
+*.smod/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

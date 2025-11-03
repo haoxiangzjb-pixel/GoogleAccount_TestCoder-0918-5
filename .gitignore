@@ -1,11 +1,12 @@
 ```
-# TypeScript/JavaScript build artifacts
-*.js
-*.tsbuildinfo
-*.map
+# Compiled files
+*.class
 
 # Dependencies
-node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Logs and temp files
 *.log
@@ -15,14 +16,16 @@ node_modules/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Coverage and test reports
-coverage/
-htmlcov/
-.nyc_output/
+# Build artifacts
+build/
+dist/
+target/
 ```

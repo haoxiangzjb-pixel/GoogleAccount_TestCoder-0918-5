@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.html
+# R plots and generated files
+Rplots.pdf
+*.pdf
+*.png
 ```

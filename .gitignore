@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added files are Kotlin source files (.kt) which are source code and should not be ignored.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+
+# Dependencies
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+```

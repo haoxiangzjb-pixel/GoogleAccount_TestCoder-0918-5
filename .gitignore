@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file is a Swift source code file (.swift) and there are no build artifacts, dependencies, or temporary files in the changes.
+Nothing needs to be added to .gitignore since only a JSX source file was added without any build artifacts, dependencies, or temporary files.

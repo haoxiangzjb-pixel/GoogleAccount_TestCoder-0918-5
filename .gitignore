@@ -1,2 +1,7 @@
-# No build artifacts, dependencies, or temp files detected
-# Source/config files only - keeping .gitignore empty
+```
+# Compiled and binary files
+*.o
+*.obj
+*.out
+test_swap
+```

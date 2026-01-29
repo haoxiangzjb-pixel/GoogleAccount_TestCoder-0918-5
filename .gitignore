@@ -1,1 +1,23 @@
-Nothing needs to be added to .gitignore since only a source code file (.cpp) was added and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.css
+!HH4oWhZVyo9KbGm8.css
+
+# Dependencies
+node_modules/
+.julia/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```

@@ -1,0 +1,10 @@
+FROM alpine:latest
+
+# Crear directorio para el volumen
+RUN mkdir -p /data
+
+# Configurar el volumen
+VOLUME ["/data"]
+
+# Comando por defecto
+CMD ["/bin/sh"]

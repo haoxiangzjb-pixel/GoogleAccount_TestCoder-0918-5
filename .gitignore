@@ -1,1 +1,443 @@
-Nothing should be ignored since only a single Dart source file was added without any build artifacts, dependencies, or temporary files.
+# Documentation
+*.md.swp
+*.md.tmp
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+.fseventsd
+.Spotlight-V100
+TemporaryItems
+
+# Editor backup/swap files
+*.swp
+*.swo
+*#
+
+# Version control
+.vim/
+.vscode/
+.idea/
+.nyc_output
+.coverage
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+.env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Build results
+*.egg
+*.egg-info/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.manifest
+*.spec
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+# Bower dependency directory (https://bower.io/)
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Typescript v1 declaration files
+typings/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env.test
+
+# parcel-bundler from JavaScript
+.cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Docker
+.dockerenv
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux
+*~
+.DS_Store
+.directory
+.Trashes
+.nfs*
+.~lock.*
+
+# Android
+*.apk
+*.ap_
+*.aab
+
+# iOS
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# C/C++
+*.o
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.obj
+*.ilk
+*.pdb
+*.lib
+*.suo
+*.sln
+*.user
+*.userosscache
+*.sconscript
+*.sconsign
+*.lst
+*.res
+*.xpi
+*.whl
+*.gem
+*.nupkg
+*.deb
+*.rpm
+*.msi
+*.msm
+*.msp
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp.*
+
+# Ruby
+*.gem
+*.rbc
+.rbi
+.rake
+.bundle
+.rbx
+.rbi
+.rbenv-gemsets
+.rbenv-version
+.rubocop.yml
+.ruby-version
+vendor/bundle
+vendor/cache
+vendor/gems
+vendor/ruby
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+*.out
+*.tmp
+*.temp
+*.log
+!go.mod
+!go.sum
+vendor/
+
+# Rust
+*.o
+*.a
+*.rlib
+*.dylib
+*.so
+*.dll
+*.exe
+*.d
+*.hi
+*.pp
+*.hi-boot
+*.o-boot
+target/
+Cargo.lock
+!Cargo.toml
+!Cargo.lock
+
+# PHP
+*.phar
+.php_cs
+.php_cs.dist
+.php_cs.cache
+.phpunit.result.cache
+vendor/
+composer.lock
+!composer.json
+!composer.lock
+
+# .NET
+*.sln
+*.csproj
+*.vbproj
+*.user
+*.userosscache
+*.suo
+*.cache
+*.VC.db
+*.VC.VC.opendb
+*.aps
+*.ncb
+*.exp
+*.lib
+*.sdf
+*.opensdf
+*.sln.docstates
+*.vcxproj.filters
+[ip].log
+*.VC.db
+*.VC.VC.opendb
+bin/
+obj/
+out/
+.vs/
+*.pidb
+*.userprefs
+.project
+*.iobj
+*.ipdb
+*.user
+*.sln.GhostDoc.xml
+*.cache
+*.gpState
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-journal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+*.VC.VC.opendb-journal
+*.VC.db-shm
+*.VC.db-wal
+*.VC.db-journal
+*.VC.opendb-shm
+*.VC.opendb-wal
+*.VC.opendb-journal......

@@ -1,0 +1,11 @@
+-- Función para calcular el volumen de una esfera
+-- Fórmula: V = (4/3) * π * r³
+function volumen_esfera(radio)
+    local pi = math.pi
+    local volumen = (4/3) * pi * (radio ^ 3)
+    return volumen
+end
+
+-- Ejemplo de uso:
+-- local radio = 5
+-- print("El volumen de la esfera es:", volumen_esfera(radio))

@@ -1,7 +1,4 @@
 ```
-# Compiled and binary files
-*.o
-*.obj
-*.out
-test_swap
+# Configuration files
+configmap_*.yaml
 ```

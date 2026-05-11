@@ -1,2 +1,27 @@
-# No build artifacts, dependencies, or temp files detected
-# Source/config files only - keeping .gitignore empty
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Protocol buffer generated files
+*_pb2.py
+
+# Dependencies
+venv/
+.venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```

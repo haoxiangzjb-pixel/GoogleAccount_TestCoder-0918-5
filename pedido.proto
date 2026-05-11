@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+message Pedido {
+  string id = 1;
+  string cliente = 2;
+  repeated Producto productos = 3;
+  float total = 4;
+  string estado = 5;
+}
+
+message Producto {
+  string nombre = 1;
+  int32 cantidad = 2;
+  float precio = 3;
+}

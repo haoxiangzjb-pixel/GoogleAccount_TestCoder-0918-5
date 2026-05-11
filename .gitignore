@@ -1,1 +1,48 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is a source code file (.ml) which should not be ignored.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.sil
+*.sil~
+*.bc
+*.o
+*.obj
+
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+*/.DS_Store
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build outputs
+bin/
+lib/
+target/
+dist/
+```

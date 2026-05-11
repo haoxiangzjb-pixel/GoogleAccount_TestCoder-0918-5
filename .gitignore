@@ -1,13 +1,26 @@
 ```
-# Temporary files
-*.tmp
+# Crystal specific
+*.cr~
 
-# Environment files
-.env.local
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Editor/IDE files
-.vscode/
+# Dependencies
+lib/
+deps/
 
-# Original rules preserved
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```

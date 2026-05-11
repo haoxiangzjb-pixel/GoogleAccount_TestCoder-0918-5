@@ -1,48 +1,28 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.sil
-*.sil~
-*.bc
-*.o
-*.obj
+# TypeScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.d.ts
 
 # Dependencies
-Packages/
-.build/
-DerivedData/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 *.swp
-*.swo
-
-# macOS
-.DS_Store
-*/.DS_Store
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
 
 # Build outputs
-bin/
-lib/
-target/
 dist/
+build/
+out/
 ```

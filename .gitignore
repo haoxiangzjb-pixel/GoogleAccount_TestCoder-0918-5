@@ -1,23 +1,4 @@
 ```
 # Compiled and build artifacts
-*.css
-!HH4oWhZVyo9KbGm8.css
-
-# Dependencies
-node_modules/
-.julia/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+*.f
 ```

@@ -1,13 +1,24 @@
 ```
-# Temporary files
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.o.adb
+*.o.ads
 
-# Environment files
-.env.local
+# Dependencies
+build/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Editor/IDE files
 .vscode/
+.idea/
+*.swp
 
-# Original rules preserved
-*.log
+# OS generated files
+.DS_Store
+Thumbs.db
 ```

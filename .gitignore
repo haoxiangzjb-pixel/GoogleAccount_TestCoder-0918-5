@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore since only a JSX source file was added without any build artifacts, dependencies, or temporary files.
+```gitignore
+# PowerShell scripts (if they are temporary/build-related)
+*.ps1
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

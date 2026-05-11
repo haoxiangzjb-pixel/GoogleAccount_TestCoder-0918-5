@@ -1,3 +1,9 @@
 ```
-*.ts
+# Erlang-specific ignores
+*.beam
+*.app
+*.appup
+*.rel
+ebin/
+test/*.beam
 ```

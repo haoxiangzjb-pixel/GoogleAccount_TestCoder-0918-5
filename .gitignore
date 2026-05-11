@@ -1,10 +1,26 @@
 ```
-# Terraform files
-*.tf
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# Temporary files
-*.tmp
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```

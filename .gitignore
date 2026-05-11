@@ -1,11 +1,12 @@
 ```
-# Terraform files
-*.tf
+# Docker-related
+*Dockerfile*
 
-# Temporary and backup files
+# Temporary and build artifacts
 *.tmp
-*.bak
-*.backup
+*.o
+*.obj
+*.out
 
 # Logs
 *.log
@@ -15,38 +16,38 @@
 .env.local
 *.env.*
 
-# IDE files
+# Dependencies and build directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+
+# Editors and IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Dependencies and build artifacts
-node_modules/
-__pycache__/
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-dist/
-build/
-target/
-.venv/
-venv/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python-specific
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.Python
+*.so
 
 # Compressed files
 *.zip

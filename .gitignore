@@ -1,1 +1,74 @@
-(image_display.py is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# PowerShell cache and temporary files
+*.ps1xml
+*.psc1
+*.psd1
+*.psm1
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.temp
+*.log
+
+# Windows system files
+.DS_Store
+desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Dependencies and build artifacts
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+.direnv/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sdf
+*.suo
+*.pdb
+
+# Archives and compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```

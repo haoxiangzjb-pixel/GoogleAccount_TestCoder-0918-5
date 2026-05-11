@@ -1,1 +1,3 @@
-Nothing should be ignored since the added files (S7Lr3uKn.f90, x6xK9QoM.f90) are source code files (.f90 extension indicates Fortran source files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+*.tex
+```

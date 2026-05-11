@@ -1,0 +1,18 @@
+# Arquivo de configuração gerado em 2026-05-11T13:26:17.241630+00:00
+
+[config]
+# Timestamp ISO 8601 completo
+timestamp_configuracao = "2026-05-11T13:26:17.241630+00:00"
+
+# Data da configuração (formato YYYY-MM-DD)
+data_configuracao = 2026-05-11
+
+# Hora da configuração (formato HH:MM:SS.ffffff)
+hora_configuracao = 13:26:17.241630
+
+# Timestamp Unix (segundos desde 1970-01-01)
+timestamp_unix = 1778505977
+
+[metadata]
+versao = "1.0"
+ambiente = "producao"

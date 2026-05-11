@@ -1,0 +1,12 @@
+# Arquivo de configuração
+# Tempo de configuração marcado com valores datetime
+
+[config]
+tempo_configuracao = 2026-05-11T13:25:44.257422
+data = 2026-05-11
+hora = 13:25:44
+timestamp = 1778505944.257422
+
+[metadata]
+criado_em = 2026-05-11T13:25:44.257422
+versao = "1.0"

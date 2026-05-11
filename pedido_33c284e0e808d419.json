@@ -1,0 +1,60 @@
+{
+  "pedido": {
+    "id": "PED-2024-001",
+    "data": "2024-01-15T14:30:00Z",
+    "status": "em_processamento",
+    "cliente": {
+      "id": "CLI-789",
+      "nome": "Maria Silva",
+      "email": "maria.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores, 123",
+        "bairro": "Centro",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01234-567",
+        "pais": "Brasil"
+      },
+      "telefone": "+55 11 98765-4321"
+    },
+    "itens": [
+      {
+        "produto_id": "PROD-001",
+        "nome": "Notebook Dell Inspiron",
+        "quantidade": 1,
+        "preco_unitario": 3500.00,
+        "subtotal": 3500.00
+      },
+      {
+        "produto_id": "PROD-002",
+        "nome": "Mouse Sem Fio",
+        "quantidade": 2,
+        "preco_unitario": 89.90,
+        "subtotal": 179.80
+      },
+      {
+        "produto_id": "PROD-003",
+        "nome": "Teclado Mecânico",
+        "quantidade": 1,
+        "preco_unitario": 299.90,
+        "subtotal": 299.90
+      }
+    ],
+    "pagamento": {
+      "metodo": "cartao_credito",
+      "parcelas": 3,
+      "valor_total": 3979.70
+    },
+    "entrega": {
+      "tipo": "expressa",
+      "prazo_estimado": "3-5 dias úteis",
+      "frete": 25.00
+    },
+    "resumo": {
+      "subtotal": 3979.70,
+      "desconto": 0.00,
+      "frete": 25.00,
+      "total": 4004.70
+    }
+  }
+}

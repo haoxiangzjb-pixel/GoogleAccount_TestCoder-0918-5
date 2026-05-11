@@ -1,0 +1,44 @@
+{
+  "pedido": {
+    "id": "PED-2024-001",
+    "data": "2024-01-15T14:30:00Z",
+    "cliente": {
+      "nome": "João Silva",
+      "email": "joao.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores, 123",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01234-567"
+      }
+    },
+    "itens": [
+      {
+        "produto": "Notebook Dell",
+        "quantidade": 1,
+        "preco_unitario": 4500.00,
+        "subtotal": 4500.00
+      },
+      {
+        "produto": "Mouse Sem Fio",
+        "quantidade": 2,
+        "preco_unitario": 85.50,
+        "subtotal": 171.00
+      },
+      {
+        "produto": "Teclado Mecânico",
+        "quantidade": 1,
+        "preco_unitario": 320.00,
+        "subtotal": 320.00
+      }
+    ],
+    "resumo": {
+      "subtotal": 4991.00,
+      "desconto": 250.00,
+      "frete": 45.90,
+      "total": 4786.90
+    },
+    "status": "em_processamento",
+    "forma_pagamento": "cartao_credito"
+  }
+}

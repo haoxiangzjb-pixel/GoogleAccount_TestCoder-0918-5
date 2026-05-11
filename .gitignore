@@ -1,1 +1,10 @@
-Nothing needs to be added to .gitignore since only a Perl source file (.pl) was added, which is a source code file that should be tracked in version control.
+```
+# Terraform files
+*.tf
+
+# Temporary files
+*.tmp
+
+# Logs
+*.log
+```

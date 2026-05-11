@@ -1,0 +1,13 @@
+a: 1
+de: 2
+linguagem: 2
+muito: 1
+o: 1
+para: 1
+perl: 3
+poderosa: 1
+processamento: 1
+programa: 1
+texto: 1
+til: 1
+uma: 1

@@ -1,0 +1,14 @@
+Contagem de Palavras
+==============================
+
+de                   1
+divertido            1
+e                    1
+em                   1
+interessante         1
+linguagem            1
+perl                 4
+poderosa             1
+programao            2
+uma                  1
+verstil              1

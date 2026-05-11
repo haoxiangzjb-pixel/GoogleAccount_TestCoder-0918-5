@@ -1,2 +1,44 @@
-# No build artifacts, dependencies, or temp files detected
-# Source/config files only - keeping .gitignore empty
+```bash
+# Shell script backups/outputs
+*.sh.swp
+*.sh~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.dylib
+*.dll
+
+# System files
+.DS_Store
+Thumbs.db
+```

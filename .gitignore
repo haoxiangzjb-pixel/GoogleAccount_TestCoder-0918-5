@@ -1,1 +1,57 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is a source code file (.ml) which should not be ignored.
+```
+# MATLAB/Octave
+*.m~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+lib/
+lib64/
+share/python-wheels/
+
+# Compression
+*.zip
+*.tar.gz
+*.tar.xz
+*.tar.bz2
+*.gz
+*.rar
+*.7z
+
+# OS generated
+.DS_Store
+Thumbs.db
+```
